@@ -4,3 +4,8 @@ __pycache__/
 *.pyc
 data/videos/
 data/segments/
+.venv/
+results/
+data/videos.csv
+data/segments.csv
+data/transcripts.csv

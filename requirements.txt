@@ -1,0 +1,9 @@
+pyyaml
+pandas
+python-dotenv
+faster-whisper
+google-genai
+openai
+gspread
+# Colab / Qwen-Omni only (see notebooks/qwen_omni_colab.ipynb):
+# transformers accelerate qwen-omni-utils torch

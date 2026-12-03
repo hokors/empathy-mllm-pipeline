@@ -1,0 +1,54 @@
+# ---------- paths ----------
+paths:
+  videos_csv: data/videos.csv          # video_id, path, type, candidate
+  segments_dir: data/segments
+  segments_csv: data/segments.csv
+  transcripts_csv: data/transcripts.csv
+  results_dir: results
+
+# ---------- segmentation ----------
+segment:
+  seconds: 10            # fixed length, no overlap (per instructor)
+  min_last_seconds: 2    # drop a trailing piece shorter than this
+  frames_per_segment: 5  # JPEG frames, used for models without native video (GPT)
+
+# ---------- speech-to-text (local Whisper via faster-whisper) ----------
+whisper:
+  model_size: large-v3   # use "tiny" or "small" for quick tests
+  device: auto           # auto | cpu | cuda
+  compute_type: auto     # auto | int8 | float16
+  language: null         # null = auto-detect (Tagalog/English mix); or "tl" / "en"
+
+# ---------- experiment grid ----------
+modes: [T, TA, TV, AV, TAV]   # T=text TA=text+audio TV=text+video(muted) AV=audio+video TAV=all
+
+models:
+  gemini:
+    backend: gemini
+    model_id: gemini-3.8-flash       # confirm in AI Studio; fallback gemini-3.6-flash
+    workers: 4
+  gpt:
+    backend: gpt
+    text_image_model: gpt-5.4-mini   # T, TV  (text + frames)
+    audio_model: gpt-audio-1.5       # TA, AV, TAV (needs audio input)
+    reasoning_effort: null           # e.g. low, to cut cost/latency (text+frames route only); null = API default
+    workers: 4
+  qwen_omni:
+    backend: qwen_omni               # runs locally (Colab GPU), see notebooks/
+    model_id: Qwen/Qwen3-Omni-30B-A3B-Instruct   # needs a big GPU; smaller: Qwen/Qwen2.5-Omni-7B
+    workers: 1
+  mock:
+    backend: mock                    # offline test model, no API calls
+    workers: 4
+
+# ---------- Google Sheets output (optional) ----------
+sheets:
+  enabled: true            # silently skipped if GSHEET_ID / credentials are not set
+  results_tab: results
+  transcripts_tab: transcripts
+  flush_every: 25          # rows per append call (keeps within API quota)
+
+# ---------- calls ----------
+run:
+  max_retries: 4
+  retry_base_seconds: 2

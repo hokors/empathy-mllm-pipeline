@@ -1,0 +1,3 @@
+video_id,path,type,candidate
+vid01,data/videos/vid01.mp4,interview,Candidate A
+vid02,data/videos/vid02.mp4,vlog,Candidate B

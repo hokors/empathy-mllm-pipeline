@@ -1,0 +1,6 @@
+.env
+secrets/
+__pycache__/
+*.pyc
+data/videos/
+data/segments/

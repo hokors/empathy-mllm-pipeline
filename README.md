@@ -4,7 +4,8 @@
 ## Overview
 Each source video (5 street interviews + 5 vlogs) is cut into fixed 10 s, non-overlapping segments. Each segment is sent as a
 **fresh, independent call** (no history / no temporal context) to three multimodal LLMs, in five input modes, and the model must
-return one of **16 Plutchik labels** (8 petals x 2 intensity levels; the most intense label of each petal is dropped) plus a
+return one of **24 Plutchik labels** (8 petals numbered 0-7 clockwise x 3 intensity levels: 1 mild, 2 basic, 3 intense), the
+main modality that drove the label (text, audio or video), plus a
 written explanation. Output goes to `results/*.jsonl` and, optionally, a Google Sheet, for scoring against the human labels.
 
 Models: Gemini Flash (`gemini-3.8-flash`), GPT (`gpt-5.4-mini` for text/frames, `gpt-audio-1.5` when audio is used), Qwen-Omni (local, Colab).
@@ -16,11 +17,11 @@ Modes: `T` text | `TA` text+audio | `TV` text+video (muted) | `AV` audio+video (
 | `config.yaml` | models, modes, segment length, Whisper, Sheets settings |
 | `src/segment.py` | ffmpeg: 10 s segments, audio (.wav), muted video, 5 frames/segment |
 | `src/transcribe.py` | local Whisper (faster-whisper) transcript per segment |
-| `src/prompts.py`, `src/labels.py` | the single shared prompt; 16-label set + petal/level lookup |
+| `src/prompts.py`, `src/labels.py` | the single shared prompt; 24-label set + petal_id/petal/level lookup |
 | `src/build_inputs.py` | which files each mode sends |
 | `src/models/` | Gemini, GPT, Qwen-Omni wrappers + offline `mock` model |
 | `src/run.py` | main loop (model x mode x segment), retries, resumable, Sheets sync |
-| `src/parse.py` | JSON parsing; labels outside the 16 -> `INVALID` |
+| `src/parse.py` | JSON parsing; labels outside the 24 -> `INVALID`; main_modality check |
 | `src/sheets.py` | Google Sheets output (optional) |
 | `src/summary.py` | health check: valid %, errors, latency, tokens |
 | `notebooks/qwen_omni_colab.ipynb` | runs Qwen-Omni on a Colab GPU |
@@ -48,8 +49,9 @@ Qwen-Omni: open `notebooks/qwen_omni_colab.ipynb` in Colab (GPU). Runs are resum
 
 ## Output
 `results/{model}_{mode}.jsonl`, one line per segment: `video_id, type, candidate, seg_idx, start, end, model, model_id, mode,
-label, petal, level, valid, explanation, latency_s, input_tokens, output_tokens, error, raw_output`. Join with the human labels on
-`(video_id, seg_idx)`. Exact match = `label`; petal ("leaf") match = `petal`.
+label, petal_id, petal, level, main_modality, modality_valid, valid, explanation, latency_s, input_tokens, output_tokens, error, raw_output`. Join with the human labels on
+`(video_id, seg_idx)`. Exact match = `label`; petal ("leaf") match = `petal` (or `petal_id`). `modality_valid = false` = the model
+cited an input it was not given in that mode.
 
 ## Third-party components
 Whisper via faster-whisper; Gemini API (Google); OpenAI API; Qwen-Omni (Alibaba, Hugging Face); ffmpeg. The pipeline code, prompt and

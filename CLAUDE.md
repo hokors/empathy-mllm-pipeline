@@ -11,9 +11,11 @@ Context for Claude Code. Put this file in the repo root (`mllm_pipeline/CLAUDE.m
 - **Data:** 10 videos (5 street interviews and 5 vlogs).
 - **Segmentation:** fixed segments of about 10 s with **no overlap**. An emotion change inside a segment is a stated limitation.
 - **No temporal context.** Each segment is a fresh, independent call with no chat history, per the instructor. Temporal context goes in Future Work.
-- **Labels:** 16 Plutchik labels, 8 petals × 2 intensity levels. The most intense label of each petal (ecstasy, admiration, terror, amazement, grief, loathing, rage, vigilance) is dropped to reduce vagueness, and the paper must justify that choice.
-  - joy: serenity, joy · trust: acceptance, trust · fear: apprehension, fear · surprise: distraction, surprise
-  - sadness: pensiveness, sadness · disgust: boredom, disgust · anger: annoyance, anger · anticipation: interest, anticipation
+- **Labels:** 24 Plutchik labels, 8 petals × 3 intensity levels (group decision, 2026-12-04; replaces the earlier 16-label set — confirm the instructor knows and the human annotators use the same 24).
+  - Petals are numbered **0–7 clockwise** from joy. Levels: **1 = mild** (outer ring), **2 = basic** (middle), **3 = intense** (centre).
+  - 0 joy: serenity, joy, ecstasy · 1 trust: acceptance, trust, admiration · 2 fear: apprehension, fear, terror · 3 surprise: distraction, surprise, amazement
+  - 4 sadness: pensiveness, sadness, grief · 5 disgust: boredom, disgust, loathing · 6 anger: annoyance, anger, rage · 7 anticipation: interest, anticipation, vigilance
+- **Main modality:** every output also names the ONE input that most influenced the label (`text`, `audio` or `video`, limited to the inputs that mode receives). `modality_valid = false` means the model named an input it wasn't given.
 - **Two match types** (Member 5 scores these): an **exact** label match and a **petal ("leaf")** match.
 - **Models:** Gemini Flash, GPT, Qwen-Omni.
 - **Modes:** `T` (text), `TA` (text+audio), `TV` (text+video, muted), `AV` (audio+video, no transcript), `TAV` (all three).
@@ -40,17 +42,17 @@ config.yaml            models, modes, segment length, Whisper, Sheets
 data/videos.csv        video_id,path,type,candidate  (see data/videos.example.csv)
 src/segment.py         ffmpeg -> per segment: .mp4, _muted.mp4, .wav (16 kHz mono), 5 frames
 src/transcribe.py      faster-whisper -> data/transcripts.csv (resumable)
-src/prompts.py         one shared prompt; JSON reply {"label","explanation"}
-src/labels.py          16 labels + petal/level lookup
+src/prompts.py         one shared prompt; JSON reply {"label","main_modality","explanation"}
+src/labels.py          24 labels + petal_id (0-7 clockwise) / petal / level lookup
 src/build_inputs.py    which files each mode sends
 src/models/            gemini.py, gpt.py, qwen_omni.py, mock.py (offline)
 src/run.py             model x mode x segment loop, retries, resumable, Sheets sync
-src/parse.py           JSON parse; labels outside the 16 -> "INVALID"
+src/parse.py           JSON parse; labels outside the 24 -> "INVALID"; main_modality check
 src/sheets.py          Google Sheets output (optional); `python -m src.sheets` resyncs
 src/summary.py         valid %, errors, latency, tokens per model x mode
 tools/make_dummy_data.py   2 fake videos for offline testing
 ```
-**Output row:** `video_id, type, candidate, seg_idx, start, end, model, model_id, mode, label, petal, level, valid, explanation, latency_s, input_tokens, output_tokens, error, raw_output`. Join with the human labels on `(video_id, seg_idx)`.
+**Output row:** `video_id, type, candidate, seg_idx, start, end, model, model_id, mode, label, petal_id, petal, level, main_modality, modality_valid, valid, explanation, latency_s, input_tokens, output_tokens, error, raw_output`. Join with the human labels on `(video_id, seg_idx)`.
 
 ## Requirements
 - **Software:** Python 3.10+, `pip install -r requirements.txt`, and **ffmpeg** on the PATH.
@@ -80,5 +82,5 @@ tools/make_dummy_data.py   2 fake videos for offline testing
 ## Rules
 - Never commit `.env`, `secrets/`, or videos.
 - Remove or anonymize private interviewees' names in transcripts and results before committing.
-- Keep the code consistent with the paper's methodology: the same prompt for all models, no temporal context, the 16 labels.
+- Keep the code consistent with the paper's methodology: the same prompt for all models, no temporal context, the 24 labels.
 - Declare AI-assisted code in the AI Use Declaration.

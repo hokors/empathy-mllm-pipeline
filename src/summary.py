@@ -16,6 +16,7 @@ def main():
         print("no results yet")
         return
     g = df.groupby(["model", "mode"]).agg(n=("label", "size"), valid_pct=("valid", lambda s: round(100 * s.mean(), 1)),
+                                          modality_ok_pct=("modality_valid", lambda s: round(100 * s.fillna(False).astype(bool).mean(), 1)),
                                           errors=("error", lambda s: s.notna().sum()), mean_latency_s=("latency_s", "mean"),
                                           in_tok=("input_tokens", "sum"), out_tok=("output_tokens", "sum")).round(2)
     print(g.to_string())

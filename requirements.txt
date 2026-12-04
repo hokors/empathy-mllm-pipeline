@@ -2,6 +2,7 @@ pyyaml
 pandas
 python-dotenv
 faster-whisper
+av<19                # av 19 removed an option faster-whisper 1.2 uses
 google-genai
 openai
 gspread

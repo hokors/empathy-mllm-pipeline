@@ -5,8 +5,8 @@ import json
 import os
 import time
 
-COLUMNS = ["video_id", "type", "candidate", "seg_idx", "start", "end", "model", "model_id", "mode", "label", "petal",
-           "level", "valid", "explanation", "latency_s", "input_tokens", "output_tokens", "error", "raw_output"]
+COLUMNS = ["video_id", "type", "candidate", "seg_idx", "start", "end", "model", "model_id", "mode", "label", "petal_id",
+           "petal", "level", "main_modality", "modality_valid", "valid", "explanation", "latency_s", "input_tokens", "output_tokens", "error", "raw_output"]
 
 
 def _cell(v):

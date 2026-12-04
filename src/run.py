@@ -94,7 +94,7 @@ def main():
                 rec = {k: seg[k] for k in ("video_id", "type", "candidate", "seg_idx", "start", "end")}
                 rec.update(model=mname, mode=mode, error=err)
                 if res is not None:
-                    rec.update(parse_output(res.text), model_id=res.model_id, raw_output=res.text, latency_s=round(res.latency_s, 3),
+                    rec.update(parse_output(res.text, mode), model_id=res.model_id, raw_output=res.text, latency_s=round(res.latency_s, 3),
                                input_tokens=res.input_tokens, output_tokens=res.output_tokens)
                 else:
                     rec.update(label="ERROR", valid=False, raw_output="", latency_s=None, input_tokens=None, output_tokens=None)

@@ -1,0 +1,11 @@
+model,mode,n,main_text_pct,main_audio_pct,main_video_pct,unique_valid_labels_in_mode,label_flip_from_T_pct,petal_flip_from_T_pct
+Gemini (Neon 4),T,69,100.0,0.0,0.0,15,0.0,0.0
+Gemini (Neon 4),TA,69,97.1,2.9,0.0,12,17.39,4.35
+Gemini (Neon 4),TV,69,97.1,0.0,2.9,14,21.74,10.14
+Gemini (Neon 4),AV,69,0.0,97.1,2.9,13,78.26,50.72
+Gemini (Neon 4),TAV,69,84.06,8.7,7.25,14,34.78,15.94
+Qwen (Qwen2.5-Omni-7B),T,69,100.0,0.0,0.0,7,0.0,0.0
+Qwen (Qwen2.5-Omni-7B),TA,69,100.0,0.0,0.0,6,36.23,37.68
+Qwen (Qwen2.5-Omni-7B),TV,69,100.0,0.0,0.0,6,26.09,26.09
+Qwen (Qwen2.5-Omni-7B),AV,69,0.0,100.0,0.0,4,69.57,69.57
+Qwen (Qwen2.5-Omni-7B),TAV,69,100.0,0.0,0.0,5,42.03,43.48

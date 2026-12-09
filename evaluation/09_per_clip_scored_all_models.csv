@@ -1,0 +1,691 @@
+model,mode,clip_id,gt_label,gt_petal,gt_level,pred_label,pred_valid,pred_is_dyad,pred_petal,pred_level,exact_match,petal_match,intensity_gap,main_modality,latency_s_per_clip
+Gemini (Neon 4),T,FB3_seg01,anticipation,anticipation,2,interest,True,False,anticipation,1,0,1,1,text,1.508
+Gemini (Neon 4),T,FB3_seg02,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,1.508
+Gemini (Neon 4),T,FB3_seg03,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,1.508
+Gemini (Neon 4),T,FB3_seg04,interest,anticipation,1,interest,True,False,anticipation,1,1,1,0,text,1.508
+Gemini (Neon 4),T,FB3_seg05,anticipation,anticipation,2,interest,True,False,anticipation,1,0,1,1,text,1.508
+Gemini (Neon 4),T,FB3_seg06,distraction,surprise,1,trust,True,False,trust,2,0,0,N/A,text,1.508
+Gemini (Neon 4),T,FB3_seg07,admiration,trust,3,trust,True,False,trust,2,0,1,1,text,1.508
+Gemini (Neon 4),T,FB3_seg08,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,1.508
+Gemini (Neon 4),T,FB3_seg09,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,1.508
+Gemini (Neon 4),T,FB3_seg10,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,1.508
+Gemini (Neon 4),T,FB3_seg11,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,1.637
+Gemini (Neon 4),T,FB3_seg12,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,1.637
+Gemini (Neon 4),T,FB5_seg01,serenity,joy,1,acceptance,True,False,trust,1,0,0,N/A,text,1.637
+Gemini (Neon 4),T,FB5_seg02,contempt,anger+disgust,N/A,pensiveness,True,False,sadness,1,0,0,N/A,text,1.637
+Gemini (Neon 4),T,FB5_seg03,acceptance,trust,1,acceptance,True,False,trust,1,1,1,0,text,1.637
+Gemini (Neon 4),T,FB5_seg04,apprehension,fear,1,apprehension,True,False,fear,1,1,1,0,text,1.637
+Gemini (Neon 4),T,FB5_seg05,apprehension,fear,1,boredom,True,False,disgust,1,0,0,N/A,text,1.637
+Gemini (Neon 4),T,FB5_seg06,apprehension,fear,1,acceptance,True,False,trust,1,0,0,N/A,text,1.637
+Gemini (Neon 4),T,FB6_seg01,joy,joy,2,trust,True,False,trust,2,0,0,N/A,text,1.637
+Gemini (Neon 4),T,FB6_seg02,trust,trust,2,admiration,True,False,trust,3,0,1,1,text,1.49
+Gemini (Neon 4),T,FB6_seg03,admiration,trust,3,admiration,True,False,trust,3,1,1,0,text,1.49
+Gemini (Neon 4),T,FB6_seg04,disapproval,sadness+surprise,N/A,pensiveness,True,False,sadness,1,0,1,N/A,text,1.49
+Gemini (Neon 4),T,FB6_seg05,joy,joy,2,annoyance,True,False,anger,1,0,0,N/A,text,1.49
+Gemini (Neon 4),T,FB6_seg06,contempt,anger+disgust,N/A,annoyance,True,False,anger,1,0,1,N/A,text,1.49
+Gemini (Neon 4),T,FB6_seg07,contempt,anger+disgust,N/A,contempt,True,True,anger+disgust,N/A,1,1,N/A,text,1.49
+Gemini (Neon 4),T,FB6_seg08,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,1.49
+Gemini (Neon 4),T,FB7_seg01,love,joy+trust,N/A,trust,True,False,trust,2,0,1,N/A,text,1.49
+Gemini (Neon 4),T,FB7_seg02,admiration,trust,3,admiration,True,False,trust,3,1,1,0,text,1.49
+Gemini (Neon 4),T,FB7_seg03,trust,trust,2,trust,True,False,trust,2,1,1,0,text,1.731
+Gemini (Neon 4),T,FB7_seg04,trust,trust,2,trust,True,False,trust,2,1,1,0,text,1.731
+Gemini (Neon 4),T,FB7_seg05,trust,trust,2,admiration,True,False,trust,3,0,1,1,text,1.731
+Gemini (Neon 4),T,FB7_seg06,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,1.731
+Gemini (Neon 4),T,FB7_seg07,contempt,anger+disgust,N/A,annoyance,True,False,anger,1,0,1,N/A,text,1.731
+Gemini (Neon 4),T,FB7_seg08,optimism,anticipation+joy,N/A,annoyance,True,False,anger,1,0,0,N/A,text,1.731
+Gemini (Neon 4),T,FB8_seg01,acceptance,trust,1,acceptance,True,False,trust,1,1,1,0,text,1.731
+Gemini (Neon 4),T,FB8_seg02,trust,trust,2,acceptance,True,False,trust,1,0,1,1,text,1.731
+Gemini (Neon 4),T,FB8_seg03,interest,anticipation,1,interest,True,False,anticipation,1,1,1,0,text,1.731
+Gemini (Neon 4),T,FB8_seg04,apprehension,fear,1,apprehension,True,False,fear,1,1,1,0,text,1.731
+Gemini (Neon 4),T,FB8_seg05,trust,trust,2,trust,True,False,trust,2,1,1,0,text,1.692
+Gemini (Neon 4),T,FB8_seg06,trust,trust,2,admiration,True,False,trust,3,0,1,1,text,1.692
+Gemini (Neon 4),T,FB8_seg07,trust,trust,2,admiration,True,False,trust,3,0,1,1,text,1.692
+Gemini (Neon 4),T,FB8_seg08,acceptance,trust,1,interest,True,False,anticipation,1,0,0,N/A,text,1.692
+Gemini (Neon 4),T,FB8_seg09,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,1.692
+Gemini (Neon 4),T,FB8_seg10,optimism,anticipation+joy,N/A,acceptance,True,False,trust,1,0,0,N/A,text,1.692
+Gemini (Neon 4),T,FB8_seg11,optimism,anticipation+joy,N/A,acceptance,True,False,trust,1,0,0,N/A,text,1.692
+Gemini (Neon 4),T,FB8_seg12,contempt,anger+disgust,N/A,annoyance,True,False,anger,1,0,1,N/A,text,1.692
+Gemini (Neon 4),T,TT1_seg01,contempt,anger+disgust,N/A,contempt,True,True,anger+disgust,N/A,1,1,N/A,text,1.565
+Gemini (Neon 4),T,TT1_seg02,disgust,disgust,2,annoyance,True,False,anger,1,0,0,N/A,text,1.565
+Gemini (Neon 4),T,TT1_seg03,aggressiveness,anger+anticipation,N/A,interest,True,False,anticipation,1,0,1,N/A,text,1.565
+Gemini (Neon 4),T,TT1_seg04,aggressiveness,anger+anticipation,N/A,optimism,True,True,anticipation+joy,N/A,0,1,N/A,text,1.565
+Gemini (Neon 4),T,TT2_seg01,pensiveness,sadness,1,interest,True,False,anticipation,1,0,0,N/A,text,1.565
+Gemini (Neon 4),T,TT2_seg02,pensiveness,sadness,1,pensiveness,True,False,sadness,1,1,1,0,text,1.565
+Gemini (Neon 4),T,TT2_seg03,contempt,anger+disgust,N/A,acceptance,True,False,trust,1,0,0,N/A,text,1.565
+Gemini (Neon 4),T,TT2_seg04,optimism,anticipation+joy,N/A,trust,True,False,trust,2,0,0,N/A,text,1.565
+Gemini (Neon 4),T,TT2_seg05,anger,anger,2,anger,True,False,anger,2,1,1,0,text,1.565
+Gemini (Neon 4),T,TT2_seg06,annoyance,anger,1,sadness,True,False,sadness,2,0,0,N/A,text,1.565
+Gemini (Neon 4),T,TT2_seg07,anger,anger,2,annoyance,True,False,anger,1,0,1,1,text,1.568
+Gemini (Neon 4),T,TT2_seg08,anger,anger,2,pensiveness,True,False,sadness,1,0,0,N/A,text,1.568
+Gemini (Neon 4),T,TT2_seg09,pensiveness,sadness,1,pensiveness,True,False,sadness,1,1,1,0,text,1.568
+Gemini (Neon 4),T,TT2_seg10,sadness,sadness,2,annoyance,True,False,anger,1,0,0,N/A,text,1.568
+Gemini (Neon 4),T,TT3_seg01,pensiveness,sadness,1,pensiveness,True,False,sadness,1,1,1,0,text,1.568
+Gemini (Neon 4),T,TT3_seg02,remorse,disgust+sadness,N/A,sadness,True,False,sadness,2,0,1,N/A,text,1.568
+Gemini (Neon 4),T,TT3_seg03,disapproval,sadness+surprise,N/A,apprehension,True,False,fear,1,0,0,N/A,text,1.568
+Gemini (Neon 4),T,TT3_seg04,fear,fear,2,apprehension,True,False,fear,1,0,1,1,text,1.568
+Gemini (Neon 4),T,TT3_seg05,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,1.568
+Gemini (Neon 4),T,TT4_seg01,serenity,joy,1,serenity,True,False,joy,1,1,1,0,text,1.994
+Gemini (Neon 4),T,TT4_seg02,serenity,joy,1,joy,True,False,joy,2,0,1,1,text,1.994
+Gemini (Neon 4),T,TT5_seg01,sadness,sadness,2,pensiveness,True,False,sadness,1,0,1,1,text,1.994
+Gemini (Neon 4),T,TT5_seg02,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,1.994
+Gemini (Neon 4),TA,FB3_seg01,anticipation,anticipation,2,interest,True,False,anticipation,1,0,1,1,text,1.967
+Gemini (Neon 4),TA,FB3_seg02,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,1.967
+Gemini (Neon 4),TA,FB3_seg03,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,1.967
+Gemini (Neon 4),TA,FB3_seg04,interest,anticipation,1,anticipation,True,False,anticipation,2,0,1,1,text,1.967
+Gemini (Neon 4),TA,FB3_seg05,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,1.967
+Gemini (Neon 4),TA,FB3_seg06,distraction,surprise,1,trust,True,False,trust,2,0,0,N/A,text,1.967
+Gemini (Neon 4),TA,FB3_seg07,admiration,trust,3,trust,True,False,trust,2,0,1,1,text,1.967
+Gemini (Neon 4),TA,FB3_seg08,apprehension,fear,1,optimism,True,True,anticipation+joy,N/A,0,0,N/A,audio,1.967
+Gemini (Neon 4),TA,FB3_seg09,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,1.967
+Gemini (Neon 4),TA,FB3_seg10,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,1.967
+Gemini (Neon 4),TA,FB3_seg11,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,1.92
+Gemini (Neon 4),TA,FB3_seg12,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,1.92
+Gemini (Neon 4),TA,FB5_seg01,serenity,joy,1,acceptance,True,False,trust,1,0,0,N/A,text,1.92
+Gemini (Neon 4),TA,FB5_seg02,contempt,anger+disgust,N/A,pensiveness,True,False,sadness,1,0,0,N/A,text,1.92
+Gemini (Neon 4),TA,FB5_seg03,acceptance,trust,1,acceptance,True,False,trust,1,1,1,0,audio,1.92
+Gemini (Neon 4),TA,FB5_seg04,apprehension,fear,1,pensiveness,True,False,sadness,1,0,0,N/A,text,1.92
+Gemini (Neon 4),TA,FB5_seg05,apprehension,fear,1,pensiveness,True,False,sadness,1,0,0,N/A,text,1.92
+Gemini (Neon 4),TA,FB5_seg06,apprehension,fear,1,acceptance,True,False,trust,1,0,0,N/A,text,1.92
+Gemini (Neon 4),TA,FB6_seg01,joy,joy,2,trust,True,False,trust,2,0,0,N/A,text,1.92
+Gemini (Neon 4),TA,FB6_seg02,trust,trust,2,trust,True,False,trust,2,1,1,0,text,2.021
+Gemini (Neon 4),TA,FB6_seg03,admiration,trust,3,admiration,True,False,trust,3,1,1,0,text,2.021
+Gemini (Neon 4),TA,FB6_seg04,disapproval,sadness+surprise,N/A,pensiveness,True,False,sadness,1,0,1,N/A,text,2.021
+Gemini (Neon 4),TA,FB6_seg05,joy,joy,2,annoyance,True,False,anger,1,0,0,N/A,text,2.021
+Gemini (Neon 4),TA,FB6_seg06,contempt,anger+disgust,N/A,annoyance,True,False,anger,1,0,1,N/A,text,2.021
+Gemini (Neon 4),TA,FB6_seg07,contempt,anger+disgust,N/A,contempt,True,True,anger+disgust,N/A,1,1,N/A,text,2.021
+Gemini (Neon 4),TA,FB6_seg08,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,2.021
+Gemini (Neon 4),TA,FB7_seg01,love,joy+trust,N/A,trust,True,False,trust,2,0,1,N/A,text,2.021
+Gemini (Neon 4),TA,FB7_seg02,admiration,trust,3,admiration,True,False,trust,3,1,1,0,text,2.021
+Gemini (Neon 4),TA,FB7_seg03,trust,trust,2,trust,True,False,trust,2,1,1,0,text,1.87
+Gemini (Neon 4),TA,FB7_seg04,trust,trust,2,trust,True,False,trust,2,1,1,0,text,1.87
+Gemini (Neon 4),TA,FB7_seg05,trust,trust,2,admiration,True,False,trust,3,0,1,1,text,1.87
+Gemini (Neon 4),TA,FB7_seg06,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,1.87
+Gemini (Neon 4),TA,FB7_seg07,contempt,anger+disgust,N/A,annoyance,True,False,anger,1,0,1,N/A,text,1.87
+Gemini (Neon 4),TA,FB7_seg08,optimism,anticipation+joy,N/A,annoyance,True,False,anger,1,0,0,N/A,text,1.87
+Gemini (Neon 4),TA,FB8_seg01,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,1.87
+Gemini (Neon 4),TA,FB8_seg02,trust,trust,2,acceptance,True,False,trust,1,0,1,1,text,1.87
+Gemini (Neon 4),TA,FB8_seg03,interest,anticipation,1,interest,True,False,anticipation,1,1,1,0,text,1.87
+Gemini (Neon 4),TA,FB8_seg04,apprehension,fear,1,apprehension,True,False,fear,1,1,1,0,text,1.87
+Gemini (Neon 4),TA,FB8_seg05,trust,trust,2,trust,True,False,trust,2,1,1,0,text,2.042
+Gemini (Neon 4),TA,FB8_seg06,trust,trust,2,trust,True,False,trust,2,1,1,0,text,2.042
+Gemini (Neon 4),TA,FB8_seg07,trust,trust,2,admiration,True,False,trust,3,0,1,1,text,2.042
+Gemini (Neon 4),TA,FB8_seg08,acceptance,trust,1,interest,True,False,anticipation,1,0,0,N/A,text,2.042
+Gemini (Neon 4),TA,FB8_seg09,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,2.042
+Gemini (Neon 4),TA,FB8_seg10,optimism,anticipation+joy,N/A,apprehension,True,False,fear,1,0,0,N/A,text,2.042
+Gemini (Neon 4),TA,FB8_seg11,optimism,anticipation+joy,N/A,acceptance,True,False,trust,1,0,0,N/A,text,2.042
+Gemini (Neon 4),TA,FB8_seg12,contempt,anger+disgust,N/A,annoyance,True,False,anger,1,0,1,N/A,text,2.042
+Gemini (Neon 4),TA,TT1_seg01,contempt,anger+disgust,N/A,contempt,True,True,anger+disgust,N/A,1,1,N/A,text,1.976
+Gemini (Neon 4),TA,TT1_seg02,disgust,disgust,2,annoyance,True,False,anger,1,0,0,N/A,text,1.976
+Gemini (Neon 4),TA,TT1_seg03,aggressiveness,anger+anticipation,N/A,interest,True,False,anticipation,1,0,1,N/A,text,1.976
+Gemini (Neon 4),TA,TT1_seg04,aggressiveness,anger+anticipation,N/A,optimism,True,True,anticipation+joy,N/A,0,1,N/A,text,1.976
+Gemini (Neon 4),TA,TT2_seg01,pensiveness,sadness,1,interest,True,False,anticipation,1,0,0,N/A,text,1.976
+Gemini (Neon 4),TA,TT2_seg02,pensiveness,sadness,1,pensiveness,True,False,sadness,1,1,1,0,text,1.976
+Gemini (Neon 4),TA,TT2_seg03,contempt,anger+disgust,N/A,acceptance,True,False,trust,1,0,0,N/A,text,1.976
+Gemini (Neon 4),TA,TT2_seg04,optimism,anticipation+joy,N/A,trust,True,False,trust,2,0,0,N/A,text,1.976
+Gemini (Neon 4),TA,TT2_seg05,anger,anger,2,annoyance,True,False,anger,1,0,1,1,text,1.976
+Gemini (Neon 4),TA,TT2_seg06,annoyance,anger,1,pensiveness,True,False,sadness,1,0,0,N/A,text,1.976
+Gemini (Neon 4),TA,TT2_seg07,anger,anger,2,annoyance,True,False,anger,1,0,1,1,text,2.003
+Gemini (Neon 4),TA,TT2_seg08,anger,anger,2,pensiveness,True,False,sadness,1,0,0,N/A,text,2.003
+Gemini (Neon 4),TA,TT2_seg09,pensiveness,sadness,1,pensiveness,True,False,sadness,1,1,1,0,text,2.003
+Gemini (Neon 4),TA,TT2_seg10,sadness,sadness,2,annoyance,True,False,anger,1,0,0,N/A,text,2.003
+Gemini (Neon 4),TA,TT3_seg01,pensiveness,sadness,1,pensiveness,True,False,sadness,1,1,1,0,text,2.003
+Gemini (Neon 4),TA,TT3_seg02,remorse,disgust+sadness,N/A,sadness,True,False,sadness,2,0,1,N/A,text,2.003
+Gemini (Neon 4),TA,TT3_seg03,disapproval,sadness+surprise,N/A,apprehension,True,False,fear,1,0,0,N/A,text,2.003
+Gemini (Neon 4),TA,TT3_seg04,fear,fear,2,apprehension,True,False,fear,1,0,1,1,text,2.003
+Gemini (Neon 4),TA,TT3_seg05,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,2.003
+Gemini (Neon 4),TA,TT4_seg01,serenity,joy,1,serenity,True,False,joy,1,1,1,0,text,2.556
+Gemini (Neon 4),TA,TT4_seg02,serenity,joy,1,serenity,True,False,joy,1,1,1,0,text,2.556
+Gemini (Neon 4),TA,TT5_seg01,sadness,sadness,2,pensiveness,True,False,sadness,1,0,1,1,text,2.556
+Gemini (Neon 4),TA,TT5_seg02,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,2.556
+Gemini (Neon 4),TV,FB3_seg01,anticipation,anticipation,2,interest,True,False,anticipation,1,0,1,1,text,2.54
+Gemini (Neon 4),TV,FB3_seg02,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,2.54
+Gemini (Neon 4),TV,FB3_seg03,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,2.54
+Gemini (Neon 4),TV,FB3_seg04,interest,anticipation,1,interest,True,False,anticipation,1,1,1,0,text,2.54
+Gemini (Neon 4),TV,FB3_seg05,anticipation,anticipation,2,interest,True,False,anticipation,1,0,1,1,text,2.54
+Gemini (Neon 4),TV,FB3_seg06,distraction,surprise,1,trust,True,False,trust,2,0,0,N/A,text,2.54
+Gemini (Neon 4),TV,FB3_seg07,admiration,trust,3,trust,True,False,trust,2,0,1,1,text,2.54
+Gemini (Neon 4),TV,FB3_seg08,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,2.54
+Gemini (Neon 4),TV,FB3_seg09,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,2.54
+Gemini (Neon 4),TV,FB3_seg10,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,2.54
+Gemini (Neon 4),TV,FB3_seg11,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,2.62
+Gemini (Neon 4),TV,FB3_seg12,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,2.62
+Gemini (Neon 4),TV,FB5_seg01,serenity,joy,1,acceptance,True,False,trust,1,0,0,N/A,text,2.62
+Gemini (Neon 4),TV,FB5_seg02,contempt,anger+disgust,N/A,serenity,True,False,joy,1,0,0,N/A,video,2.62
+Gemini (Neon 4),TV,FB5_seg03,acceptance,trust,1,acceptance,True,False,trust,1,1,1,0,text,2.62
+Gemini (Neon 4),TV,FB5_seg04,apprehension,fear,1,pensiveness,True,False,sadness,1,0,0,N/A,text,2.62
+Gemini (Neon 4),TV,FB5_seg05,apprehension,fear,1,pensiveness,True,False,sadness,1,0,0,N/A,text,2.62
+Gemini (Neon 4),TV,FB5_seg06,apprehension,fear,1,acceptance,True,False,trust,1,0,0,N/A,text,2.62
+Gemini (Neon 4),TV,FB6_seg01,joy,joy,2,trust,True,False,trust,2,0,0,N/A,text,2.62
+Gemini (Neon 4),TV,FB6_seg02,trust,trust,2,admiration,True,False,trust,3,0,1,1,text,2.626
+Gemini (Neon 4),TV,FB6_seg03,admiration,trust,3,admiration,True,False,trust,3,1,1,0,text,2.626
+Gemini (Neon 4),TV,FB6_seg04,disapproval,sadness+surprise,N/A,pensiveness,True,False,sadness,1,0,1,N/A,text,2.626
+Gemini (Neon 4),TV,FB6_seg05,joy,joy,2,annoyance,True,False,anger,1,0,0,N/A,text,2.626
+Gemini (Neon 4),TV,FB6_seg06,contempt,anger+disgust,N/A,annoyance,True,False,anger,1,0,1,N/A,text,2.626
+Gemini (Neon 4),TV,FB6_seg07,contempt,anger+disgust,N/A,disgust,True,False,disgust,2,0,1,N/A,text,2.626
+Gemini (Neon 4),TV,FB6_seg08,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,2.626
+Gemini (Neon 4),TV,FB7_seg01,love,joy+trust,N/A,trust,True,False,trust,2,0,1,N/A,text,2.626
+Gemini (Neon 4),TV,FB7_seg02,admiration,trust,3,admiration,True,False,trust,3,1,1,0,text,2.626
+Gemini (Neon 4),TV,FB7_seg03,trust,trust,2,trust,True,False,trust,2,1,1,0,text,2.689
+Gemini (Neon 4),TV,FB7_seg04,trust,trust,2,trust,True,False,trust,2,1,1,0,text,2.689
+Gemini (Neon 4),TV,FB7_seg05,trust,trust,2,admiration,True,False,trust,3,0,1,1,text,2.689
+Gemini (Neon 4),TV,FB7_seg06,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,2.689
+Gemini (Neon 4),TV,FB7_seg07,contempt,anger+disgust,N/A,contempt,True,True,anger+disgust,N/A,1,1,N/A,text,2.689
+Gemini (Neon 4),TV,FB7_seg08,optimism,anticipation+joy,N/A,disgust,True,False,disgust,2,0,0,N/A,video,2.689
+Gemini (Neon 4),TV,FB8_seg01,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,2.689
+Gemini (Neon 4),TV,FB8_seg02,trust,trust,2,acceptance,True,False,trust,1,0,1,1,text,2.689
+Gemini (Neon 4),TV,FB8_seg03,interest,anticipation,1,annoyance,True,False,anger,1,0,0,N/A,text,2.689
+Gemini (Neon 4),TV,FB8_seg04,apprehension,fear,1,apprehension,True,False,fear,1,1,1,0,text,2.689
+Gemini (Neon 4),TV,FB8_seg05,trust,trust,2,trust,True,False,trust,2,1,1,0,text,2.576
+Gemini (Neon 4),TV,FB8_seg06,trust,trust,2,admiration,True,False,trust,3,0,1,1,text,2.576
+Gemini (Neon 4),TV,FB8_seg07,trust,trust,2,admiration,True,False,trust,3,0,1,1,text,2.576
+Gemini (Neon 4),TV,FB8_seg08,acceptance,trust,1,interest,True,False,anticipation,1,0,0,N/A,text,2.576
+Gemini (Neon 4),TV,FB8_seg09,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,2.576
+Gemini (Neon 4),TV,FB8_seg10,optimism,anticipation+joy,N/A,acceptance,True,False,trust,1,0,0,N/A,text,2.576
+Gemini (Neon 4),TV,FB8_seg11,optimism,anticipation+joy,N/A,acceptance,True,False,trust,1,0,0,N/A,text,2.576
+Gemini (Neon 4),TV,FB8_seg12,contempt,anger+disgust,N/A,annoyance,True,False,anger,1,0,1,N/A,text,2.576
+Gemini (Neon 4),TV,TT1_seg01,contempt,anger+disgust,N/A,contempt,True,True,anger+disgust,N/A,1,1,N/A,text,2.686
+Gemini (Neon 4),TV,TT1_seg02,disgust,disgust,2,annoyance,True,False,anger,1,0,0,N/A,text,2.686
+Gemini (Neon 4),TV,TT1_seg03,aggressiveness,anger+anticipation,N/A,interest,True,False,anticipation,1,0,1,N/A,text,2.686
+Gemini (Neon 4),TV,TT1_seg04,aggressiveness,anger+anticipation,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,2.686
+Gemini (Neon 4),TV,TT2_seg01,pensiveness,sadness,1,interest,True,False,anticipation,1,0,0,N/A,text,2.686
+Gemini (Neon 4),TV,TT2_seg02,pensiveness,sadness,1,pensiveness,True,False,sadness,1,1,1,0,text,2.686
+Gemini (Neon 4),TV,TT2_seg03,contempt,anger+disgust,N/A,acceptance,True,False,trust,1,0,0,N/A,text,2.686
+Gemini (Neon 4),TV,TT2_seg04,optimism,anticipation+joy,N/A,trust,True,False,trust,2,0,0,N/A,text,2.686
+Gemini (Neon 4),TV,TT2_seg05,anger,anger,2,annoyance,True,False,anger,1,0,1,1,text,2.686
+Gemini (Neon 4),TV,TT2_seg06,annoyance,anger,1,pensiveness,True,False,sadness,1,0,0,N/A,text,2.686
+Gemini (Neon 4),TV,TT2_seg07,anger,anger,2,annoyance,True,False,anger,1,0,1,1,text,2.496
+Gemini (Neon 4),TV,TT2_seg08,anger,anger,2,annoyance,True,False,anger,1,0,1,1,text,2.496
+Gemini (Neon 4),TV,TT2_seg09,pensiveness,sadness,1,pensiveness,True,False,sadness,1,1,1,0,text,2.496
+Gemini (Neon 4),TV,TT2_seg10,sadness,sadness,2,anger,True,False,anger,2,0,0,N/A,text,2.496
+Gemini (Neon 4),TV,TT3_seg01,pensiveness,sadness,1,pensiveness,True,False,sadness,1,1,1,0,text,2.496
+Gemini (Neon 4),TV,TT3_seg02,remorse,disgust+sadness,N/A,sadness,True,False,sadness,2,0,1,N/A,text,2.496
+Gemini (Neon 4),TV,TT3_seg03,disapproval,sadness+surprise,N/A,apprehension,True,False,fear,1,0,0,N/A,text,2.496
+Gemini (Neon 4),TV,TT3_seg04,fear,fear,2,sadness,True,False,sadness,2,0,0,N/A,text,2.496
+Gemini (Neon 4),TV,TT3_seg05,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,2.496
+Gemini (Neon 4),TV,TT4_seg01,serenity,joy,1,serenity,True,False,joy,1,1,1,0,text,3.184
+Gemini (Neon 4),TV,TT4_seg02,serenity,joy,1,joy,True,False,joy,2,0,1,1,text,3.184
+Gemini (Neon 4),TV,TT5_seg01,sadness,sadness,2,pensiveness,True,False,sadness,1,0,1,1,text,3.184
+Gemini (Neon 4),TV,TT5_seg02,sadness,sadness,2,pensiveness,True,False,sadness,1,0,1,1,text,3.184
+Gemini (Neon 4),AV,FB3_seg01,anticipation,anticipation,2,interest,True,False,anticipation,1,0,1,1,audio,2.766
+Gemini (Neon 4),AV,FB3_seg02,optimism,anticipation+joy,N/A,trust,True,False,trust,2,0,0,N/A,audio,2.766
+Gemini (Neon 4),AV,FB3_seg03,optimism,anticipation+joy,N/A,trust,True,False,trust,2,0,0,N/A,audio,2.766
+Gemini (Neon 4),AV,FB3_seg04,interest,anticipation,1,interest,True,False,anticipation,1,1,1,0,audio,2.766
+Gemini (Neon 4),AV,FB3_seg05,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,audio,2.766
+Gemini (Neon 4),AV,FB3_seg06,distraction,surprise,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,2.766
+Gemini (Neon 4),AV,FB3_seg07,admiration,trust,3,anticipation,True,False,anticipation,2,0,0,N/A,audio,2.766
+Gemini (Neon 4),AV,FB3_seg08,apprehension,fear,1,annoyance,True,False,anger,1,0,0,N/A,audio,2.766
+Gemini (Neon 4),AV,FB3_seg09,anticipation,anticipation,2,optimism,True,True,anticipation+joy,N/A,0,1,N/A,audio,2.766
+Gemini (Neon 4),AV,FB3_seg10,annoyance,anger,1,optimism,True,True,anticipation+joy,N/A,0,0,N/A,audio,2.766
+Gemini (Neon 4),AV,FB3_seg11,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,audio,2.543
+Gemini (Neon 4),AV,FB3_seg12,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,audio,2.543
+Gemini (Neon 4),AV,FB5_seg01,serenity,joy,1,trust,True,False,trust,2,0,0,N/A,audio,2.543
+Gemini (Neon 4),AV,FB5_seg02,contempt,anger+disgust,N/A,apprehension,True,False,fear,1,0,0,N/A,audio,2.543
+Gemini (Neon 4),AV,FB5_seg03,acceptance,trust,1,acceptance,True,False,trust,1,1,1,0,audio,2.543
+Gemini (Neon 4),AV,FB5_seg04,apprehension,fear,1,pensiveness,True,False,sadness,1,0,0,N/A,audio,2.543
+Gemini (Neon 4),AV,FB5_seg05,apprehension,fear,1,acceptance,True,False,trust,1,0,0,N/A,audio,2.543
+Gemini (Neon 4),AV,FB5_seg06,apprehension,fear,1,acceptance,True,False,trust,1,0,0,N/A,audio,2.543
+Gemini (Neon 4),AV,FB6_seg01,joy,joy,2,admiration,True,False,trust,3,0,0,N/A,audio,2.543
+Gemini (Neon 4),AV,FB6_seg02,trust,trust,2,annoyance,True,False,anger,1,0,0,N/A,audio,2.841
+Gemini (Neon 4),AV,FB6_seg03,admiration,trust,3,trust,True,False,trust,2,0,1,1,audio,2.841
+Gemini (Neon 4),AV,FB6_seg04,disapproval,sadness+surprise,N/A,admiration,True,False,trust,3,0,0,N/A,audio,2.841
+Gemini (Neon 4),AV,FB6_seg05,joy,joy,2,pensiveness,True,False,sadness,1,0,0,N/A,audio,2.841
+Gemini (Neon 4),AV,FB6_seg06,contempt,anger+disgust,N/A,acceptance,True,False,trust,1,0,0,N/A,audio,2.841
+Gemini (Neon 4),AV,FB6_seg07,contempt,anger+disgust,N/A,annoyance,True,False,anger,1,0,1,N/A,audio,2.841
+Gemini (Neon 4),AV,FB6_seg08,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,audio,2.841
+Gemini (Neon 4),AV,FB7_seg01,love,joy+trust,N/A,interest,True,False,anticipation,1,0,0,N/A,video,2.841
+Gemini (Neon 4),AV,FB7_seg02,admiration,trust,3,trust,True,False,trust,2,0,1,1,audio,2.841
+Gemini (Neon 4),AV,FB7_seg03,trust,trust,2,trust,True,False,trust,2,1,1,0,audio,2.676
+Gemini (Neon 4),AV,FB7_seg04,trust,trust,2,trust,True,False,trust,2,1,1,0,audio,2.676
+Gemini (Neon 4),AV,FB7_seg05,trust,trust,2,admiration,True,False,trust,3,0,1,1,audio,2.676
+Gemini (Neon 4),AV,FB7_seg06,optimism,anticipation+joy,N/A,trust,True,False,trust,2,0,0,N/A,audio,2.676
+Gemini (Neon 4),AV,FB7_seg07,contempt,anger+disgust,N/A,optimism,True,True,anticipation+joy,N/A,0,0,N/A,audio,2.676
+Gemini (Neon 4),AV,FB7_seg08,optimism,anticipation+joy,N/A,contempt,True,True,anger+disgust,N/A,0,0,N/A,audio,2.676
+Gemini (Neon 4),AV,FB8_seg01,acceptance,trust,1,contempt,True,True,anger+disgust,N/A,0,0,N/A,audio,2.676
+Gemini (Neon 4),AV,FB8_seg02,trust,trust,2,apprehension,True,False,fear,1,0,0,N/A,audio,2.676
+Gemini (Neon 4),AV,FB8_seg03,interest,anticipation,1,acceptance,True,False,trust,1,0,0,N/A,audio,2.676
+Gemini (Neon 4),AV,FB8_seg04,apprehension,fear,1,annoyance,True,False,anger,1,0,0,N/A,audio,2.676
+Gemini (Neon 4),AV,FB8_seg05,trust,trust,2,apprehension,True,False,fear,1,0,0,N/A,audio,2.741
+Gemini (Neon 4),AV,FB8_seg06,trust,trust,2,acceptance,True,False,trust,1,0,1,1,audio,2.741
+Gemini (Neon 4),AV,FB8_seg07,trust,trust,2,trust,True,False,trust,2,1,1,0,audio,2.741
+Gemini (Neon 4),AV,FB8_seg08,acceptance,trust,1,admiration,True,False,trust,3,0,1,2,audio,2.741
+Gemini (Neon 4),AV,FB8_seg09,acceptance,trust,1,admiration,True,False,trust,3,0,1,2,audio,2.741
+Gemini (Neon 4),AV,FB8_seg10,optimism,anticipation+joy,N/A,interest,True,False,anticipation,1,0,1,N/A,audio,2.741
+Gemini (Neon 4),AV,FB8_seg11,optimism,anticipation+joy,N/A,trust,True,False,trust,2,0,0,N/A,audio,2.741
+Gemini (Neon 4),AV,FB8_seg12,contempt,anger+disgust,N/A,serenity,True,False,joy,1,0,0,N/A,video,2.741
+Gemini (Neon 4),AV,TT1_seg01,contempt,anger+disgust,N/A,annoyance,True,False,anger,1,0,1,N/A,audio,2.605
+Gemini (Neon 4),AV,TT1_seg02,disgust,disgust,2,contempt,True,True,anger+disgust,N/A,0,1,N/A,audio,2.605
+Gemini (Neon 4),AV,TT1_seg03,aggressiveness,anger+anticipation,N/A,annoyance,True,False,anger,1,0,1,N/A,audio,2.605
+Gemini (Neon 4),AV,TT1_seg04,aggressiveness,anger+anticipation,N/A,interest,True,False,anticipation,1,0,1,N/A,audio,2.605
+Gemini (Neon 4),AV,TT2_seg01,pensiveness,sadness,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,2.605
+Gemini (Neon 4),AV,TT2_seg02,pensiveness,sadness,1,interest,True,False,anticipation,1,0,0,N/A,audio,2.605
+Gemini (Neon 4),AV,TT2_seg03,contempt,anger+disgust,N/A,interest,True,False,anticipation,1,0,0,N/A,audio,2.605
+Gemini (Neon 4),AV,TT2_seg04,optimism,anticipation+joy,N/A,pensiveness,True,False,sadness,1,0,0,N/A,audio,2.605
+Gemini (Neon 4),AV,TT2_seg05,anger,anger,2,trust,True,False,trust,2,0,0,N/A,audio,2.605
+Gemini (Neon 4),AV,TT2_seg06,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,audio,2.605
+Gemini (Neon 4),AV,TT2_seg07,anger,anger,2,trust,True,False,trust,2,0,0,N/A,audio,2.649
+Gemini (Neon 4),AV,TT2_seg08,anger,anger,2,pensiveness,True,False,sadness,1,0,0,N/A,audio,2.649
+Gemini (Neon 4),AV,TT2_seg09,pensiveness,sadness,1,sadness,True,False,sadness,2,0,1,1,audio,2.649
+Gemini (Neon 4),AV,TT2_seg10,sadness,sadness,2,annoyance,True,False,anger,1,0,0,N/A,audio,2.649
+Gemini (Neon 4),AV,TT3_seg01,pensiveness,sadness,1,annoyance,True,False,anger,1,0,0,N/A,audio,2.649
+Gemini (Neon 4),AV,TT3_seg02,remorse,disgust+sadness,N/A,anger,True,False,anger,2,0,0,N/A,audio,2.649
+Gemini (Neon 4),AV,TT3_seg03,disapproval,sadness+surprise,N/A,sadness,True,False,sadness,2,0,1,N/A,audio,2.649
+Gemini (Neon 4),AV,TT3_seg04,fear,fear,2,apprehension,True,False,fear,1,0,1,1,audio,2.649
+Gemini (Neon 4),AV,TT3_seg05,sadness,sadness,2,apprehension,True,False,fear,1,0,0,N/A,audio,2.649
+Gemini (Neon 4),AV,TT4_seg01,serenity,joy,1,serenity,True,False,joy,1,1,1,0,audio,3.352
+Gemini (Neon 4),AV,TT4_seg02,serenity,joy,1,serenity,True,False,joy,1,1,1,0,audio,3.352
+Gemini (Neon 4),AV,TT5_seg01,sadness,sadness,2,pensiveness,True,False,sadness,1,0,1,1,audio,3.352
+Gemini (Neon 4),AV,TT5_seg02,sadness,sadness,2,pensiveness,True,False,sadness,1,0,1,1,audio,3.352
+Gemini (Neon 4),TAV,FB3_seg01,anticipation,anticipation,2,interest,True,False,anticipation,1,0,1,1,text,2.616
+Gemini (Neon 4),TAV,FB3_seg02,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,2.616
+Gemini (Neon 4),TAV,FB3_seg03,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,2.616
+Gemini (Neon 4),TAV,FB3_seg04,interest,anticipation,1,interest,True,False,anticipation,1,1,1,0,text,2.616
+Gemini (Neon 4),TAV,FB3_seg05,anticipation,anticipation,2,acceptance,True,False,trust,1,0,0,N/A,text,2.616
+Gemini (Neon 4),TAV,FB3_seg06,distraction,surprise,1,trust,True,False,trust,2,0,0,N/A,text,2.616
+Gemini (Neon 4),TAV,FB3_seg07,admiration,trust,3,trust,True,False,trust,2,0,1,1,text,2.616
+Gemini (Neon 4),TAV,FB3_seg08,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,2.616
+Gemini (Neon 4),TAV,FB3_seg09,anticipation,anticipation,2,optimism,True,True,anticipation+joy,N/A,0,1,N/A,video,2.616
+Gemini (Neon 4),TAV,FB3_seg10,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,2.616
+Gemini (Neon 4),TAV,FB3_seg11,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,2.689
+Gemini (Neon 4),TAV,FB3_seg12,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,2.689
+Gemini (Neon 4),TAV,FB5_seg01,serenity,joy,1,acceptance,True,False,trust,1,0,0,N/A,text,2.689
+Gemini (Neon 4),TAV,FB5_seg02,contempt,anger+disgust,N/A,serenity,True,False,joy,1,0,0,N/A,video,2.689
+Gemini (Neon 4),TAV,FB5_seg03,acceptance,trust,1,serenity,True,False,joy,1,0,0,N/A,video,2.689
+Gemini (Neon 4),TAV,FB5_seg04,apprehension,fear,1,pensiveness,True,False,sadness,1,0,0,N/A,text,2.689
+Gemini (Neon 4),TAV,FB5_seg05,apprehension,fear,1,pensiveness,True,False,sadness,1,0,0,N/A,text,2.689
+Gemini (Neon 4),TAV,FB5_seg06,apprehension,fear,1,acceptance,True,False,trust,1,0,0,N/A,text,2.689
+Gemini (Neon 4),TAV,FB6_seg01,joy,joy,2,trust,True,False,trust,2,0,0,N/A,text,2.689
+Gemini (Neon 4),TAV,FB6_seg02,trust,trust,2,trust,True,False,trust,2,1,1,0,text,2.645
+Gemini (Neon 4),TAV,FB6_seg03,admiration,trust,3,admiration,True,False,trust,3,1,1,0,text,2.645
+Gemini (Neon 4),TAV,FB6_seg04,disapproval,sadness+surprise,N/A,pensiveness,True,False,sadness,1,0,1,N/A,text,2.645
+Gemini (Neon 4),TAV,FB6_seg05,joy,joy,2,annoyance,True,False,anger,1,0,0,N/A,text,2.645
+Gemini (Neon 4),TAV,FB6_seg06,contempt,anger+disgust,N/A,annoyance,True,False,anger,1,0,1,N/A,text,2.645
+Gemini (Neon 4),TAV,FB6_seg07,contempt,anger+disgust,N/A,contempt,True,True,anger+disgust,N/A,1,1,N/A,text,2.645
+Gemini (Neon 4),TAV,FB6_seg08,annoyance,anger,1,annoyance,True,False,anger,1,1,1,0,text,2.645
+Gemini (Neon 4),TAV,FB7_seg01,love,joy+trust,N/A,trust,True,False,trust,2,0,1,N/A,text,2.645
+Gemini (Neon 4),TAV,FB7_seg02,admiration,trust,3,joy,True,False,joy,2,0,0,N/A,video,2.645
+Gemini (Neon 4),TAV,FB7_seg03,trust,trust,2,trust,True,False,trust,2,1,1,0,text,2.986
+Gemini (Neon 4),TAV,FB7_seg04,trust,trust,2,admiration,True,False,trust,3,0,1,1,text,2.986
+Gemini (Neon 4),TAV,FB7_seg05,trust,trust,2,trust,True,False,trust,2,1,1,0,text,2.986
+Gemini (Neon 4),TAV,FB7_seg06,optimism,anticipation+joy,N/A,optimism,True,True,anticipation+joy,N/A,1,1,N/A,text,2.986
+Gemini (Neon 4),TAV,FB7_seg07,contempt,anger+disgust,N/A,annoyance,True,False,anger,1,0,1,N/A,text,2.986
+Gemini (Neon 4),TAV,FB7_seg08,optimism,anticipation+joy,N/A,annoyance,True,False,anger,1,0,0,N/A,text,2.986
+Gemini (Neon 4),TAV,FB8_seg01,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,2.986
+Gemini (Neon 4),TAV,FB8_seg02,trust,trust,2,apprehension,True,False,fear,1,0,0,N/A,text,2.986
+Gemini (Neon 4),TAV,FB8_seg03,interest,anticipation,1,interest,True,False,anticipation,1,1,1,0,text,2.986
+Gemini (Neon 4),TAV,FB8_seg04,apprehension,fear,1,apprehension,True,False,fear,1,1,1,0,text,2.986
+Gemini (Neon 4),TAV,FB8_seg05,trust,trust,2,trust,True,False,trust,2,1,1,0,text,2.604
+Gemini (Neon 4),TAV,FB8_seg06,trust,trust,2,trust,True,False,trust,2,1,1,0,text,2.604
+Gemini (Neon 4),TAV,FB8_seg07,trust,trust,2,admiration,True,False,trust,3,0,1,1,text,2.604
+Gemini (Neon 4),TAV,FB8_seg08,acceptance,trust,1,interest,True,False,anticipation,1,0,0,N/A,text,2.604
+Gemini (Neon 4),TAV,FB8_seg09,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,2.604
+Gemini (Neon 4),TAV,FB8_seg10,optimism,anticipation+joy,N/A,apprehension,True,False,fear,1,0,0,N/A,text,2.604
+Gemini (Neon 4),TAV,FB8_seg11,optimism,anticipation+joy,N/A,acceptance,True,False,trust,1,0,0,N/A,text,2.604
+Gemini (Neon 4),TAV,FB8_seg12,contempt,anger+disgust,N/A,annoyance,True,False,anger,1,0,1,N/A,text,2.604
+Gemini (Neon 4),TAV,TT1_seg01,contempt,anger+disgust,N/A,contempt,True,True,anger+disgust,N/A,1,1,N/A,text,2.62
+Gemini (Neon 4),TAV,TT1_seg02,disgust,disgust,2,annoyance,True,False,anger,1,0,0,N/A,text,2.62
+Gemini (Neon 4),TAV,TT1_seg03,aggressiveness,anger+anticipation,N/A,interest,True,False,anticipation,1,0,1,N/A,text,2.62
+Gemini (Neon 4),TAV,TT1_seg04,aggressiveness,anger+anticipation,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,2.62
+Gemini (Neon 4),TAV,TT2_seg01,pensiveness,sadness,1,interest,True,False,anticipation,1,0,0,N/A,audio,2.62
+Gemini (Neon 4),TAV,TT2_seg02,pensiveness,sadness,1,pensiveness,True,False,sadness,1,1,1,0,audio,2.62
+Gemini (Neon 4),TAV,TT2_seg03,contempt,anger+disgust,N/A,annoyance,True,False,anger,1,0,1,N/A,audio,2.62
+Gemini (Neon 4),TAV,TT2_seg04,optimism,anticipation+joy,N/A,trust,True,False,trust,2,0,0,N/A,text,2.62
+Gemini (Neon 4),TAV,TT2_seg05,anger,anger,2,annoyance,True,False,anger,1,0,1,1,text,2.62
+Gemini (Neon 4),TAV,TT2_seg06,annoyance,anger,1,pensiveness,True,False,sadness,1,0,0,N/A,text,2.62
+Gemini (Neon 4),TAV,TT2_seg07,anger,anger,2,annoyance,True,False,anger,1,0,1,1,audio,2.539
+Gemini (Neon 4),TAV,TT2_seg08,anger,anger,2,annoyance,True,False,anger,1,0,1,1,video,2.539
+Gemini (Neon 4),TAV,TT2_seg09,pensiveness,sadness,1,annoyance,True,False,anger,1,0,0,N/A,text,2.539
+Gemini (Neon 4),TAV,TT2_seg10,sadness,sadness,2,anger,True,False,anger,2,0,0,N/A,text,2.539
+Gemini (Neon 4),TAV,TT3_seg01,pensiveness,sadness,1,pensiveness,True,False,sadness,1,1,1,0,audio,2.539
+Gemini (Neon 4),TAV,TT3_seg02,remorse,disgust+sadness,N/A,sadness,True,False,sadness,2,0,1,N/A,text,2.539
+Gemini (Neon 4),TAV,TT3_seg03,disapproval,sadness+surprise,N/A,apprehension,True,False,fear,1,0,0,N/A,text,2.539
+Gemini (Neon 4),TAV,TT3_seg04,fear,fear,2,apprehension,True,False,fear,1,0,1,1,audio,2.539
+Gemini (Neon 4),TAV,TT3_seg05,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,2.539
+Gemini (Neon 4),TAV,TT4_seg01,serenity,joy,1,serenity,True,False,joy,1,1,1,0,text,3.241
+Gemini (Neon 4),TAV,TT4_seg02,serenity,joy,1,serenity,True,False,joy,1,1,1,0,text,3.241
+Gemini (Neon 4),TAV,TT5_seg01,sadness,sadness,2,pensiveness,True,False,sadness,1,0,1,1,text,3.241
+Gemini (Neon 4),TAV,TT5_seg02,sadness,sadness,2,pensiveness,True,False,sadness,1,0,1,1,text,3.241
+Qwen (Qwen2.5-Omni-7B),T,FB3_seg01,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,10.38
+Qwen (Qwen2.5-Omni-7B),T,FB3_seg02,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,5.33
+Qwen (Qwen2.5-Omni-7B),T,FB3_seg03,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,6.29
+Qwen (Qwen2.5-Omni-7B),T,FB3_seg04,interest,anticipation,1,anger,True,False,anger,2,0,0,N/A,text,4.31
+Qwen (Qwen2.5-Omni-7B),T,FB3_seg05,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,5.47
+Qwen (Qwen2.5-Omni-7B),T,FB3_seg06,distraction,surprise,1,sadness,True,False,sadness,2,0,0,N/A,text,5.32
+Qwen (Qwen2.5-Omni-7B),T,FB3_seg07,admiration,trust,3,trust,True,False,trust,2,0,1,1,text,5.59
+Qwen (Qwen2.5-Omni-7B),T,FB3_seg08,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,6.05
+Qwen (Qwen2.5-Omni-7B),T,FB3_seg09,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,4.58
+Qwen (Qwen2.5-Omni-7B),T,FB3_seg10,annoyance,anger,1,anticipation,True,False,anticipation,2,0,0,N/A,text,6.81
+Qwen (Qwen2.5-Omni-7B),T,FB3_seg11,annoyance,anger,1,trust,True,False,trust,2,0,0,N/A,text,5.99
+Qwen (Qwen2.5-Omni-7B),T,FB3_seg12,annoyance,anger,1,anger,True,False,anger,2,0,1,1,text,4.29
+Qwen (Qwen2.5-Omni-7B),T,FB5_seg01,serenity,joy,1,trust,True,False,trust,2,0,0,N/A,text,6.15
+Qwen (Qwen2.5-Omni-7B),T,FB5_seg02,contempt,anger+disgust,N/A,sadness,True,False,sadness,2,0,0,N/A,text,5.63
+Qwen (Qwen2.5-Omni-7B),T,FB5_seg03,acceptance,trust,1,anticipation,True,False,anticipation,2,0,0,N/A,text,5.45
+Qwen (Qwen2.5-Omni-7B),T,FB5_seg04,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,7.33
+Qwen (Qwen2.5-Omni-7B),T,FB5_seg05,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,5.79
+Qwen (Qwen2.5-Omni-7B),T,FB5_seg06,apprehension,fear,1,invalid,False,False,INVALID,N/A,0,0,N/A,text,4.98
+Qwen (Qwen2.5-Omni-7B),T,FB6_seg01,joy,joy,2,trust,True,False,trust,2,0,0,N/A,text,7.31
+Qwen (Qwen2.5-Omni-7B),T,FB6_seg02,trust,trust,2,trust,True,False,trust,2,1,1,0,text,4.92
+Qwen (Qwen2.5-Omni-7B),T,FB6_seg03,admiration,trust,3,anticipation,True,False,anticipation,2,0,0,N/A,text,6.47
+Qwen (Qwen2.5-Omni-7B),T,FB6_seg04,disapproval,sadness+surprise,N/A,sadness,True,False,sadness,2,0,1,N/A,text,5.26
+Qwen (Qwen2.5-Omni-7B),T,FB6_seg05,joy,joy,2,trust,True,False,trust,2,0,0,N/A,text,4.83
+Qwen (Qwen2.5-Omni-7B),T,FB6_seg06,contempt,anger+disgust,N/A,trust,True,False,trust,2,0,0,N/A,text,4.66
+Qwen (Qwen2.5-Omni-7B),T,FB6_seg07,contempt,anger+disgust,N/A,trust,True,False,trust,2,0,0,N/A,text,6.52
+Qwen (Qwen2.5-Omni-7B),T,FB6_seg08,annoyance,anger,1,anger,True,False,anger,2,0,1,1,text,5.02
+Qwen (Qwen2.5-Omni-7B),T,FB7_seg01,love,joy+trust,N/A,trust,True,False,trust,2,0,1,N/A,text,5.33
+Qwen (Qwen2.5-Omni-7B),T,FB7_seg02,admiration,trust,3,joy,True,False,joy,2,0,0,N/A,text,5.52
+Qwen (Qwen2.5-Omni-7B),T,FB7_seg03,trust,trust,2,trust,True,False,trust,2,1,1,0,text,5.3
+Qwen (Qwen2.5-Omni-7B),T,FB7_seg04,trust,trust,2,trust,True,False,trust,2,1,1,0,text,5.73
+Qwen (Qwen2.5-Omni-7B),T,FB7_seg05,trust,trust,2,trust,True,False,trust,2,1,1,0,text,5.18
+Qwen (Qwen2.5-Omni-7B),T,FB7_seg06,optimism,anticipation+joy,N/A,anger,True,False,anger,2,0,0,N/A,text,4.59
+Qwen (Qwen2.5-Omni-7B),T,FB7_seg07,contempt,anger+disgust,N/A,trust,True,False,trust,2,0,0,N/A,text,5.33
+Qwen (Qwen2.5-Omni-7B),T,FB7_seg08,optimism,anticipation+joy,N/A,trust,True,False,trust,2,0,0,N/A,text,5.06
+Qwen (Qwen2.5-Omni-7B),T,FB8_seg01,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,4.45
+Qwen (Qwen2.5-Omni-7B),T,FB8_seg02,trust,trust,2,trust,True,False,trust,2,1,1,0,text,6.11
+Qwen (Qwen2.5-Omni-7B),T,FB8_seg03,interest,anticipation,1,anticipation,True,False,anticipation,2,0,1,1,text,6.16
+Qwen (Qwen2.5-Omni-7B),T,FB8_seg04,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,6.63
+Qwen (Qwen2.5-Omni-7B),T,FB8_seg05,trust,trust,2,trust,True,False,trust,2,1,1,0,text,5.56
+Qwen (Qwen2.5-Omni-7B),T,FB8_seg06,trust,trust,2,anger,True,False,anger,2,0,0,N/A,text,4.72
+Qwen (Qwen2.5-Omni-7B),T,FB8_seg07,trust,trust,2,trust,True,False,trust,2,1,1,0,text,5.25
+Qwen (Qwen2.5-Omni-7B),T,FB8_seg08,acceptance,trust,1,anticipation,True,False,anticipation,2,0,0,N/A,text,5.52
+Qwen (Qwen2.5-Omni-7B),T,FB8_seg09,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,5.41
+Qwen (Qwen2.5-Omni-7B),T,FB8_seg10,optimism,anticipation+joy,N/A,anger,True,False,anger,2,0,0,N/A,text,5.75
+Qwen (Qwen2.5-Omni-7B),T,FB8_seg11,optimism,anticipation+joy,N/A,trust,True,False,trust,2,0,0,N/A,text,4.67
+Qwen (Qwen2.5-Omni-7B),T,FB8_seg12,contempt,anger+disgust,N/A,anger,True,False,anger,2,0,1,N/A,text,4.93
+Qwen (Qwen2.5-Omni-7B),T,TT1_seg01,contempt,anger+disgust,N/A,anger,True,False,anger,2,0,1,N/A,text,5.78
+Qwen (Qwen2.5-Omni-7B),T,TT1_seg02,disgust,disgust,2,anticipation,True,False,anticipation,2,0,0,N/A,text,5.94
+Qwen (Qwen2.5-Omni-7B),T,TT1_seg03,aggressiveness,anger+anticipation,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,5.64
+Qwen (Qwen2.5-Omni-7B),T,TT1_seg04,aggressiveness,anger+anticipation,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,4.55
+Qwen (Qwen2.5-Omni-7B),T,TT2_seg01,pensiveness,sadness,1,trust,True,False,trust,2,0,0,N/A,text,4.21
+Qwen (Qwen2.5-Omni-7B),T,TT2_seg02,pensiveness,sadness,1,anger,True,False,anger,2,0,0,N/A,text,4.96
+Qwen (Qwen2.5-Omni-7B),T,TT2_seg03,contempt,anger+disgust,N/A,trust,True,False,trust,2,0,0,N/A,text,7.1
+Qwen (Qwen2.5-Omni-7B),T,TT2_seg04,optimism,anticipation+joy,N/A,trust,True,False,trust,2,0,0,N/A,text,5.23
+Qwen (Qwen2.5-Omni-7B),T,TT2_seg05,anger,anger,2,anticipation,True,False,anticipation,2,0,0,N/A,text,6.24
+Qwen (Qwen2.5-Omni-7B),T,TT2_seg06,annoyance,anger,1,sadness,True,False,sadness,2,0,0,N/A,text,4.81
+Qwen (Qwen2.5-Omni-7B),T,TT2_seg07,anger,anger,2,anger,True,False,anger,2,1,1,0,text,5.31
+Qwen (Qwen2.5-Omni-7B),T,TT2_seg08,anger,anger,2,trust,True,False,trust,2,0,0,N/A,text,5.83
+Qwen (Qwen2.5-Omni-7B),T,TT2_seg09,pensiveness,sadness,1,sadness,True,False,sadness,2,0,1,1,text,4.55
+Qwen (Qwen2.5-Omni-7B),T,TT2_seg10,sadness,sadness,2,anger,True,False,anger,2,0,0,N/A,text,5.36
+Qwen (Qwen2.5-Omni-7B),T,TT3_seg01,pensiveness,sadness,1,love,True,True,joy+trust,N/A,0,0,N/A,text,5.45
+Qwen (Qwen2.5-Omni-7B),T,TT3_seg02,remorse,disgust+sadness,N/A,anger,True,False,anger,2,0,0,N/A,text,5.77
+Qwen (Qwen2.5-Omni-7B),T,TT3_seg03,disapproval,sadness+surprise,N/A,sadness,True,False,sadness,2,0,1,N/A,text,4.46
+Qwen (Qwen2.5-Omni-7B),T,TT3_seg04,fear,fear,2,sadness,True,False,sadness,2,0,0,N/A,text,5.45
+Qwen (Qwen2.5-Omni-7B),T,TT3_seg05,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,5.58
+Qwen (Qwen2.5-Omni-7B),T,TT4_seg01,serenity,joy,1,serenity,True,False,joy,1,1,1,0,text,4.89
+Qwen (Qwen2.5-Omni-7B),T,TT4_seg02,serenity,joy,1,joy,True,False,joy,2,0,1,1,text,5.56
+Qwen (Qwen2.5-Omni-7B),T,TT5_seg01,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,4.57
+Qwen (Qwen2.5-Omni-7B),T,TT5_seg02,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,6.1
+Qwen (Qwen2.5-Omni-7B),TA,FB3_seg01,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,10.63
+Qwen (Qwen2.5-Omni-7B),TA,FB3_seg02,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,5.76
+Qwen (Qwen2.5-Omni-7B),TA,FB3_seg03,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,5.14
+Qwen (Qwen2.5-Omni-7B),TA,FB3_seg04,interest,anticipation,1,anticipation,True,False,anticipation,2,0,1,1,text,4.91
+Qwen (Qwen2.5-Omni-7B),TA,FB3_seg05,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,4.81
+Qwen (Qwen2.5-Omni-7B),TA,FB3_seg06,distraction,surprise,1,anticipation,True,False,anticipation,2,0,0,N/A,text,6.36
+Qwen (Qwen2.5-Omni-7B),TA,FB3_seg07,admiration,trust,3,anticipation,True,False,anticipation,2,0,0,N/A,text,6.13
+Qwen (Qwen2.5-Omni-7B),TA,FB3_seg08,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,6.1
+Qwen (Qwen2.5-Omni-7B),TA,FB3_seg09,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,4.73
+Qwen (Qwen2.5-Omni-7B),TA,FB3_seg10,annoyance,anger,1,anticipation,True,False,anticipation,2,0,0,N/A,text,4.93
+Qwen (Qwen2.5-Omni-7B),TA,FB3_seg11,annoyance,anger,1,anticipation,True,False,anticipation,2,0,0,N/A,text,5.42
+Qwen (Qwen2.5-Omni-7B),TA,FB3_seg12,annoyance,anger,1,anger,True,False,anger,2,0,1,1,text,5.35
+Qwen (Qwen2.5-Omni-7B),TA,FB5_seg01,serenity,joy,1,anticipation,True,False,anticipation,2,0,0,N/A,text,6.72
+Qwen (Qwen2.5-Omni-7B),TA,FB5_seg02,contempt,anger+disgust,N/A,sadness,True,False,sadness,2,0,0,N/A,text,4.98
+Qwen (Qwen2.5-Omni-7B),TA,FB5_seg03,acceptance,trust,1,anticipation,True,False,anticipation,2,0,0,N/A,text,5.87
+Qwen (Qwen2.5-Omni-7B),TA,FB5_seg04,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,5.9
+Qwen (Qwen2.5-Omni-7B),TA,FB5_seg05,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,5.05
+Qwen (Qwen2.5-Omni-7B),TA,FB5_seg06,apprehension,fear,1,invalid,False,False,INVALID,N/A,0,0,N/A,text,5.22
+Qwen (Qwen2.5-Omni-7B),TA,FB6_seg01,joy,joy,2,trust,True,False,trust,2,0,0,N/A,text,5.85
+Qwen (Qwen2.5-Omni-7B),TA,FB6_seg02,trust,trust,2,trust,True,False,trust,2,1,1,0,text,4.53
+Qwen (Qwen2.5-Omni-7B),TA,FB6_seg03,admiration,trust,3,anticipation,True,False,anticipation,2,0,0,N/A,text,6.66
+Qwen (Qwen2.5-Omni-7B),TA,FB6_seg04,disapproval,sadness+surprise,N/A,sadness,True,False,sadness,2,0,1,N/A,text,5.57
+Qwen (Qwen2.5-Omni-7B),TA,FB6_seg05,joy,joy,2,anticipation,True,False,anticipation,2,0,0,N/A,text,5.62
+Qwen (Qwen2.5-Omni-7B),TA,FB6_seg06,contempt,anger+disgust,N/A,anger,True,False,anger,2,0,1,N/A,text,4.6
+Qwen (Qwen2.5-Omni-7B),TA,FB6_seg07,contempt,anger+disgust,N/A,trust,True,False,trust,2,0,0,N/A,text,6.61
+Qwen (Qwen2.5-Omni-7B),TA,FB6_seg08,annoyance,anger,1,anger,True,False,anger,2,0,1,1,text,7.12
+Qwen (Qwen2.5-Omni-7B),TA,FB7_seg01,love,joy+trust,N/A,trust,True,False,trust,2,0,1,N/A,text,5.11
+Qwen (Qwen2.5-Omni-7B),TA,FB7_seg02,admiration,trust,3,trust,True,False,trust,2,0,1,1,text,4.64
+Qwen (Qwen2.5-Omni-7B),TA,FB7_seg03,trust,trust,2,trust,True,False,trust,2,1,1,0,text,5.51
+Qwen (Qwen2.5-Omni-7B),TA,FB7_seg04,trust,trust,2,anticipation,True,False,anticipation,2,0,0,N/A,text,5.23
+Qwen (Qwen2.5-Omni-7B),TA,FB7_seg05,trust,trust,2,trust,True,False,trust,2,1,1,0,text,5.57
+Qwen (Qwen2.5-Omni-7B),TA,FB7_seg06,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,5.51
+Qwen (Qwen2.5-Omni-7B),TA,FB7_seg07,contempt,anger+disgust,N/A,anticipation,True,False,anticipation,2,0,0,N/A,text,5.29
+Qwen (Qwen2.5-Omni-7B),TA,FB7_seg08,optimism,anticipation+joy,N/A,trust,True,False,trust,2,0,0,N/A,text,5.46
+Qwen (Qwen2.5-Omni-7B),TA,FB8_seg01,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,6.53
+Qwen (Qwen2.5-Omni-7B),TA,FB8_seg02,trust,trust,2,anticipation,True,False,anticipation,2,0,0,N/A,text,4.73
+Qwen (Qwen2.5-Omni-7B),TA,FB8_seg03,interest,anticipation,1,anticipation,True,False,anticipation,2,0,1,1,text,5.5
+Qwen (Qwen2.5-Omni-7B),TA,FB8_seg04,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,7.59
+Qwen (Qwen2.5-Omni-7B),TA,FB8_seg05,trust,trust,2,trust,True,False,trust,2,1,1,0,text,5.39
+Qwen (Qwen2.5-Omni-7B),TA,FB8_seg06,trust,trust,2,anticipation,True,False,anticipation,2,0,0,N/A,text,5.82
+Qwen (Qwen2.5-Omni-7B),TA,FB8_seg07,trust,trust,2,anticipation,True,False,anticipation,2,0,0,N/A,text,7.4
+Qwen (Qwen2.5-Omni-7B),TA,FB8_seg08,acceptance,trust,1,anticipation,True,False,anticipation,2,0,0,N/A,text,5.45
+Qwen (Qwen2.5-Omni-7B),TA,FB8_seg09,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,5.73
+Qwen (Qwen2.5-Omni-7B),TA,FB8_seg10,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,5.44
+Qwen (Qwen2.5-Omni-7B),TA,FB8_seg11,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,4.98
+Qwen (Qwen2.5-Omni-7B),TA,FB8_seg12,contempt,anger+disgust,N/A,anger,True,False,anger,2,0,1,N/A,text,5.12
+Qwen (Qwen2.5-Omni-7B),TA,TT1_seg01,contempt,anger+disgust,N/A,anger,True,False,anger,2,0,1,N/A,text,7.33
+Qwen (Qwen2.5-Omni-7B),TA,TT1_seg02,disgust,disgust,2,anticipation,True,False,anticipation,2,0,0,N/A,text,5.67
+Qwen (Qwen2.5-Omni-7B),TA,TT1_seg03,aggressiveness,anger+anticipation,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,4.99
+Qwen (Qwen2.5-Omni-7B),TA,TT1_seg04,aggressiveness,anger+anticipation,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,5.35
+Qwen (Qwen2.5-Omni-7B),TA,TT2_seg01,pensiveness,sadness,1,anticipation,True,False,anticipation,2,0,0,N/A,text,5.06
+Qwen (Qwen2.5-Omni-7B),TA,TT2_seg02,pensiveness,sadness,1,anticipation,True,False,anticipation,2,0,0,N/A,text,5.28
+Qwen (Qwen2.5-Omni-7B),TA,TT2_seg03,contempt,anger+disgust,N/A,anticipation,True,False,anticipation,2,0,0,N/A,text,7.97
+Qwen (Qwen2.5-Omni-7B),TA,TT2_seg04,optimism,anticipation+joy,N/A,anger,True,False,anger,2,0,0,N/A,text,7.4
+Qwen (Qwen2.5-Omni-7B),TA,TT2_seg05,anger,anger,2,anticipation,True,False,anticipation,2,0,0,N/A,text,5.75
+Qwen (Qwen2.5-Omni-7B),TA,TT2_seg06,annoyance,anger,1,sadness,True,False,sadness,2,0,0,N/A,text,5.21
+Qwen (Qwen2.5-Omni-7B),TA,TT2_seg07,anger,anger,2,anger,True,False,anger,2,1,1,0,text,5.01
+Qwen (Qwen2.5-Omni-7B),TA,TT2_seg08,anger,anger,2,trust,True,False,trust,2,0,0,N/A,text,5.57
+Qwen (Qwen2.5-Omni-7B),TA,TT2_seg09,pensiveness,sadness,1,anticipation,True,False,anticipation,2,0,0,N/A,text,5.26
+Qwen (Qwen2.5-Omni-7B),TA,TT2_seg10,sadness,sadness,2,anticipation,True,False,anticipation,2,0,0,N/A,text,5.16
+Qwen (Qwen2.5-Omni-7B),TA,TT3_seg01,pensiveness,sadness,1,sadness,True,False,sadness,2,0,1,1,text,5.21
+Qwen (Qwen2.5-Omni-7B),TA,TT3_seg02,remorse,disgust+sadness,N/A,anticipation,True,False,anticipation,2,0,0,N/A,text,4.89
+Qwen (Qwen2.5-Omni-7B),TA,TT3_seg03,disapproval,sadness+surprise,N/A,sadness,True,False,sadness,2,0,1,N/A,text,4.7
+Qwen (Qwen2.5-Omni-7B),TA,TT3_seg04,fear,fear,2,anger,True,False,anger,2,0,0,N/A,text,5.43
+Qwen (Qwen2.5-Omni-7B),TA,TT3_seg05,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,5.94
+Qwen (Qwen2.5-Omni-7B),TA,TT4_seg01,serenity,joy,1,serenity,True,False,joy,1,1,1,0,text,5.31
+Qwen (Qwen2.5-Omni-7B),TA,TT4_seg02,serenity,joy,1,joy,True,False,joy,2,0,1,1,text,8.33
+Qwen (Qwen2.5-Omni-7B),TA,TT5_seg01,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,5.91
+Qwen (Qwen2.5-Omni-7B),TA,TT5_seg02,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,4.94
+Qwen (Qwen2.5-Omni-7B),TV,FB3_seg01,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,11.91
+Qwen (Qwen2.5-Omni-7B),TV,FB3_seg02,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,7.15
+Qwen (Qwen2.5-Omni-7B),TV,FB3_seg03,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,8.48
+Qwen (Qwen2.5-Omni-7B),TV,FB3_seg04,interest,anticipation,1,anger,True,False,anger,2,0,0,N/A,text,6.55
+Qwen (Qwen2.5-Omni-7B),TV,FB3_seg05,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,9.52
+Qwen (Qwen2.5-Omni-7B),TV,FB3_seg06,distraction,surprise,1,trust,True,False,trust,2,0,0,N/A,text,7.6
+Qwen (Qwen2.5-Omni-7B),TV,FB3_seg07,admiration,trust,3,anticipation,True,False,anticipation,2,0,0,N/A,text,8.77
+Qwen (Qwen2.5-Omni-7B),TV,FB3_seg08,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,6.83
+Qwen (Qwen2.5-Omni-7B),TV,FB3_seg09,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,8.08
+Qwen (Qwen2.5-Omni-7B),TV,FB3_seg10,annoyance,anger,1,anticipation,True,False,anticipation,2,0,0,N/A,text,7.32
+Qwen (Qwen2.5-Omni-7B),TV,FB3_seg11,annoyance,anger,1,anticipation,True,False,anticipation,2,0,0,N/A,text,8.25
+Qwen (Qwen2.5-Omni-7B),TV,FB3_seg12,annoyance,anger,1,anticipation,True,False,anticipation,2,0,0,N/A,text,6.31
+Qwen (Qwen2.5-Omni-7B),TV,FB5_seg01,serenity,joy,1,trust,True,False,trust,2,0,0,N/A,text,8.51
+Qwen (Qwen2.5-Omni-7B),TV,FB5_seg02,contempt,anger+disgust,N/A,sadness,True,False,sadness,2,0,0,N/A,text,7.12
+Qwen (Qwen2.5-Omni-7B),TV,FB5_seg03,acceptance,trust,1,anticipation,True,False,anticipation,2,0,0,N/A,text,8.45
+Qwen (Qwen2.5-Omni-7B),TV,FB5_seg04,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,8.52
+Qwen (Qwen2.5-Omni-7B),TV,FB5_seg05,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,6.91
+Qwen (Qwen2.5-Omni-7B),TV,FB5_seg06,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,6.38
+Qwen (Qwen2.5-Omni-7B),TV,FB6_seg01,joy,joy,2,trust,True,False,trust,2,0,0,N/A,text,7.26
+Qwen (Qwen2.5-Omni-7B),TV,FB6_seg02,trust,trust,2,trust,True,False,trust,2,1,1,0,text,6.73
+Qwen (Qwen2.5-Omni-7B),TV,FB6_seg03,admiration,trust,3,anticipation,True,False,anticipation,2,0,0,N/A,text,8.7
+Qwen (Qwen2.5-Omni-7B),TV,FB6_seg04,disapproval,sadness+surprise,N/A,sadness,True,False,sadness,2,0,1,N/A,text,6.76
+Qwen (Qwen2.5-Omni-7B),TV,FB6_seg05,joy,joy,2,anticipation,True,False,anticipation,2,0,0,N/A,text,7.38
+Qwen (Qwen2.5-Omni-7B),TV,FB6_seg06,contempt,anger+disgust,N/A,trust,True,False,trust,2,0,0,N/A,text,7.15
+Qwen (Qwen2.5-Omni-7B),TV,FB6_seg07,contempt,anger+disgust,N/A,trust,True,False,trust,2,0,0,N/A,text,9.66
+Qwen (Qwen2.5-Omni-7B),TV,FB6_seg08,annoyance,anger,1,anger,True,False,anger,2,0,1,1,text,6.5
+Qwen (Qwen2.5-Omni-7B),TV,FB7_seg01,love,joy+trust,N/A,trust,True,False,trust,2,0,1,N/A,text,8.13
+Qwen (Qwen2.5-Omni-7B),TV,FB7_seg02,admiration,trust,3,trust,True,False,trust,2,0,1,1,text,5.99
+Qwen (Qwen2.5-Omni-7B),TV,FB7_seg03,trust,trust,2,trust,True,False,trust,2,1,1,0,text,7.27
+Qwen (Qwen2.5-Omni-7B),TV,FB7_seg04,trust,trust,2,trust,True,False,trust,2,1,1,0,text,7.46
+Qwen (Qwen2.5-Omni-7B),TV,FB7_seg05,trust,trust,2,trust,True,False,trust,2,1,1,0,text,7.17
+Qwen (Qwen2.5-Omni-7B),TV,FB7_seg06,optimism,anticipation+joy,N/A,anger,True,False,anger,2,0,0,N/A,text,10.22
+Qwen (Qwen2.5-Omni-7B),TV,FB7_seg07,contempt,anger+disgust,N/A,anticipation,True,False,anticipation,2,0,0,N/A,text,9.32
+Qwen (Qwen2.5-Omni-7B),TV,FB7_seg08,optimism,anticipation+joy,N/A,anger,True,False,anger,2,0,0,N/A,text,6.35
+Qwen (Qwen2.5-Omni-7B),TV,FB8_seg01,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,7.48
+Qwen (Qwen2.5-Omni-7B),TV,FB8_seg02,trust,trust,2,anticipation,True,False,anticipation,2,0,0,N/A,text,6.92
+Qwen (Qwen2.5-Omni-7B),TV,FB8_seg03,interest,anticipation,1,anticipation,True,False,anticipation,2,0,1,1,text,9.52
+Qwen (Qwen2.5-Omni-7B),TV,FB8_seg04,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,9.42
+Qwen (Qwen2.5-Omni-7B),TV,FB8_seg05,trust,trust,2,trust,True,False,trust,2,1,1,0,text,7.41
+Qwen (Qwen2.5-Omni-7B),TV,FB8_seg06,trust,trust,2,anger,True,False,anger,2,0,0,N/A,text,6.55
+Qwen (Qwen2.5-Omni-7B),TV,FB8_seg07,trust,trust,2,anticipation,True,False,anticipation,2,0,0,N/A,text,8.83
+Qwen (Qwen2.5-Omni-7B),TV,FB8_seg08,acceptance,trust,1,anticipation,True,False,anticipation,2,0,0,N/A,text,7.34
+Qwen (Qwen2.5-Omni-7B),TV,FB8_seg09,acceptance,trust,1,anticipation,True,False,anticipation,2,0,0,N/A,text,8.63
+Qwen (Qwen2.5-Omni-7B),TV,FB8_seg10,optimism,anticipation+joy,N/A,anger,True,False,anger,2,0,0,N/A,text,6.72
+Qwen (Qwen2.5-Omni-7B),TV,FB8_seg11,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,8.17
+Qwen (Qwen2.5-Omni-7B),TV,FB8_seg12,contempt,anger+disgust,N/A,anger,True,False,anger,2,0,1,N/A,text,7.56
+Qwen (Qwen2.5-Omni-7B),TV,TT1_seg01,contempt,anger+disgust,N/A,anger,True,False,anger,2,0,1,N/A,text,7.27
+Qwen (Qwen2.5-Omni-7B),TV,TT1_seg02,disgust,disgust,2,anticipation,True,False,anticipation,2,0,0,N/A,text,8.37
+Qwen (Qwen2.5-Omni-7B),TV,TT1_seg03,aggressiveness,anger+anticipation,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,7.89
+Qwen (Qwen2.5-Omni-7B),TV,TT1_seg04,aggressiveness,anger+anticipation,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,7.62
+Qwen (Qwen2.5-Omni-7B),TV,TT2_seg01,pensiveness,sadness,1,anticipation,True,False,anticipation,2,0,0,N/A,text,7.39
+Qwen (Qwen2.5-Omni-7B),TV,TT2_seg02,pensiveness,sadness,1,trust,True,False,trust,2,0,0,N/A,text,7.26
+Qwen (Qwen2.5-Omni-7B),TV,TT2_seg03,contempt,anger+disgust,N/A,anticipation,True,False,anticipation,2,0,0,N/A,text,8.8
+Qwen (Qwen2.5-Omni-7B),TV,TT2_seg04,optimism,anticipation+joy,N/A,trust,True,False,trust,2,0,0,N/A,text,7.6
+Qwen (Qwen2.5-Omni-7B),TV,TT2_seg05,anger,anger,2,anticipation,True,False,anticipation,2,0,0,N/A,text,9.27
+Qwen (Qwen2.5-Omni-7B),TV,TT2_seg06,annoyance,anger,1,sadness,True,False,sadness,2,0,0,N/A,text,7.89
+Qwen (Qwen2.5-Omni-7B),TV,TT2_seg07,anger,anger,2,anger,True,False,anger,2,1,1,0,text,8.02
+Qwen (Qwen2.5-Omni-7B),TV,TT2_seg08,anger,anger,2,trust,True,False,trust,2,0,0,N/A,text,7.66
+Qwen (Qwen2.5-Omni-7B),TV,TT2_seg09,pensiveness,sadness,1,sadness,True,False,sadness,2,0,1,1,text,6.96
+Qwen (Qwen2.5-Omni-7B),TV,TT2_seg10,sadness,sadness,2,anticipation,True,False,anticipation,2,0,0,N/A,text,8.24
+Qwen (Qwen2.5-Omni-7B),TV,TT3_seg01,pensiveness,sadness,1,love,True,True,joy+trust,N/A,0,0,N/A,text,7.56
+Qwen (Qwen2.5-Omni-7B),TV,TT3_seg02,remorse,disgust+sadness,N/A,anger,True,False,anger,2,0,0,N/A,text,7.6
+Qwen (Qwen2.5-Omni-7B),TV,TT3_seg03,disapproval,sadness+surprise,N/A,sadness,True,False,sadness,2,0,1,N/A,text,7.98
+Qwen (Qwen2.5-Omni-7B),TV,TT3_seg04,fear,fear,2,sadness,True,False,sadness,2,0,0,N/A,text,8.23
+Qwen (Qwen2.5-Omni-7B),TV,TT3_seg05,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,7.15
+Qwen (Qwen2.5-Omni-7B),TV,TT4_seg01,serenity,joy,1,serenity,True,False,joy,1,1,1,0,text,7.13
+Qwen (Qwen2.5-Omni-7B),TV,TT4_seg02,serenity,joy,1,anticipation,True,False,anticipation,2,0,0,N/A,text,8.59
+Qwen (Qwen2.5-Omni-7B),TV,TT5_seg01,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,7.02
+Qwen (Qwen2.5-Omni-7B),TV,TT5_seg02,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,8.22
+Qwen (Qwen2.5-Omni-7B),AV,FB3_seg01,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,audio,13.1
+Qwen (Qwen2.5-Omni-7B),AV,FB3_seg02,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,audio,10.09
+Qwen (Qwen2.5-Omni-7B),AV,FB3_seg03,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,audio,8.91
+Qwen (Qwen2.5-Omni-7B),AV,FB3_seg04,interest,anticipation,1,anticipation,True,False,anticipation,2,0,1,1,audio,7.29
+Qwen (Qwen2.5-Omni-7B),AV,FB3_seg05,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,audio,8.75
+Qwen (Qwen2.5-Omni-7B),AV,FB3_seg06,distraction,surprise,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.31
+Qwen (Qwen2.5-Omni-7B),AV,FB3_seg07,admiration,trust,3,anticipation,True,False,anticipation,2,0,0,N/A,audio,8.82
+Qwen (Qwen2.5-Omni-7B),AV,FB3_seg08,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.99
+Qwen (Qwen2.5-Omni-7B),AV,FB3_seg09,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,audio,9.13
+Qwen (Qwen2.5-Omni-7B),AV,FB3_seg10,annoyance,anger,1,anger,True,False,anger,2,0,1,1,audio,6.8
+Qwen (Qwen2.5-Omni-7B),AV,FB3_seg11,annoyance,anger,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,8.91
+Qwen (Qwen2.5-Omni-7B),AV,FB3_seg12,annoyance,anger,1,anger,True,False,anger,2,0,1,1,audio,5.9
+Qwen (Qwen2.5-Omni-7B),AV,FB5_seg01,serenity,joy,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,8.49
+Qwen (Qwen2.5-Omni-7B),AV,FB5_seg02,contempt,anger+disgust,N/A,anticipation,True,False,anticipation,2,0,0,N/A,audio,8.15
+Qwen (Qwen2.5-Omni-7B),AV,FB5_seg03,acceptance,trust,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,8.31
+Qwen (Qwen2.5-Omni-7B),AV,FB5_seg04,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.26
+Qwen (Qwen2.5-Omni-7B),AV,FB5_seg05,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.3
+Qwen (Qwen2.5-Omni-7B),AV,FB5_seg06,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,6.58
+Qwen (Qwen2.5-Omni-7B),AV,FB6_seg01,joy,joy,2,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.33
+Qwen (Qwen2.5-Omni-7B),AV,FB6_seg02,trust,trust,2,trust,True,False,trust,2,1,1,0,audio,6.45
+Qwen (Qwen2.5-Omni-7B),AV,FB6_seg03,admiration,trust,3,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.32
+Qwen (Qwen2.5-Omni-7B),AV,FB6_seg04,disapproval,sadness+surprise,N/A,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.26
+Qwen (Qwen2.5-Omni-7B),AV,FB6_seg05,joy,joy,2,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.32
+Qwen (Qwen2.5-Omni-7B),AV,FB6_seg06,contempt,anger+disgust,N/A,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.68
+Qwen (Qwen2.5-Omni-7B),AV,FB6_seg07,contempt,anger+disgust,N/A,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.37
+Qwen (Qwen2.5-Omni-7B),AV,FB6_seg08,annoyance,anger,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.55
+Qwen (Qwen2.5-Omni-7B),AV,FB7_seg01,love,joy+trust,N/A,anticipation,True,False,anticipation,2,0,0,N/A,audio,8.32
+Qwen (Qwen2.5-Omni-7B),AV,FB7_seg02,admiration,trust,3,anticipation,True,False,anticipation,2,0,0,N/A,audio,6.82
+Qwen (Qwen2.5-Omni-7B),AV,FB7_seg03,trust,trust,2,anger,True,False,anger,2,0,0,N/A,audio,8.04
+Qwen (Qwen2.5-Omni-7B),AV,FB7_seg04,trust,trust,2,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.54
+Qwen (Qwen2.5-Omni-7B),AV,FB7_seg05,trust,trust,2,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.56
+Qwen (Qwen2.5-Omni-7B),AV,FB7_seg06,optimism,anticipation+joy,N/A,anger,True,False,anger,2,0,0,N/A,audio,7.36
+Qwen (Qwen2.5-Omni-7B),AV,FB7_seg07,contempt,anger+disgust,N/A,anticipation,True,False,anticipation,2,0,0,N/A,audio,8.15
+Qwen (Qwen2.5-Omni-7B),AV,FB7_seg08,optimism,anticipation+joy,N/A,anger,True,False,anger,2,0,0,N/A,audio,7.01
+Qwen (Qwen2.5-Omni-7B),AV,FB8_seg01,acceptance,trust,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,8.09
+Qwen (Qwen2.5-Omni-7B),AV,FB8_seg02,trust,trust,2,anger,True,False,anger,2,0,0,N/A,audio,7.04
+Qwen (Qwen2.5-Omni-7B),AV,FB8_seg03,interest,anticipation,1,anger,True,False,anger,2,0,0,N/A,audio,8.24
+Qwen (Qwen2.5-Omni-7B),AV,FB8_seg04,apprehension,fear,1,anger,True,False,anger,2,0,0,N/A,audio,7.14
+Qwen (Qwen2.5-Omni-7B),AV,FB8_seg05,trust,trust,2,anger,True,False,anger,2,0,0,N/A,audio,7.1
+Qwen (Qwen2.5-Omni-7B),AV,FB8_seg06,trust,trust,2,anger,True,False,anger,2,0,0,N/A,audio,7.56
+Qwen (Qwen2.5-Omni-7B),AV,FB8_seg07,trust,trust,2,anger,True,False,anger,2,0,0,N/A,audio,7.72
+Qwen (Qwen2.5-Omni-7B),AV,FB8_seg08,acceptance,trust,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.36
+Qwen (Qwen2.5-Omni-7B),AV,FB8_seg09,acceptance,trust,1,anger,True,False,anger,2,0,0,N/A,audio,7.06
+Qwen (Qwen2.5-Omni-7B),AV,FB8_seg10,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,audio,7.9
+Qwen (Qwen2.5-Omni-7B),AV,FB8_seg11,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,audio,7.44
+Qwen (Qwen2.5-Omni-7B),AV,FB8_seg12,contempt,anger+disgust,N/A,anger,True,False,anger,2,0,1,N/A,audio,6.44
+Qwen (Qwen2.5-Omni-7B),AV,TT1_seg01,contempt,anger+disgust,N/A,anger,True,False,anger,2,0,1,N/A,audio,7.51
+Qwen (Qwen2.5-Omni-7B),AV,TT1_seg02,disgust,disgust,2,anger,True,False,anger,2,0,0,N/A,audio,7.86
+Qwen (Qwen2.5-Omni-7B),AV,TT1_seg03,aggressiveness,anger+anticipation,N/A,anger,True,False,anger,2,0,1,N/A,audio,7.33
+Qwen (Qwen2.5-Omni-7B),AV,TT1_seg04,aggressiveness,anger+anticipation,N/A,anticipation,True,False,anticipation,2,0,1,N/A,audio,8.26
+Qwen (Qwen2.5-Omni-7B),AV,TT2_seg01,pensiveness,sadness,1,anger,True,False,anger,2,0,0,N/A,audio,7.53
+Qwen (Qwen2.5-Omni-7B),AV,TT2_seg02,pensiveness,sadness,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,8.99
+Qwen (Qwen2.5-Omni-7B),AV,TT2_seg03,contempt,anger+disgust,N/A,anger,True,False,anger,2,0,1,N/A,audio,7.48
+Qwen (Qwen2.5-Omni-7B),AV,TT2_seg04,optimism,anticipation+joy,N/A,anger,True,False,anger,2,0,0,N/A,audio,8.02
+Qwen (Qwen2.5-Omni-7B),AV,TT2_seg05,anger,anger,2,anger,True,False,anger,2,1,1,0,audio,7.76
+Qwen (Qwen2.5-Omni-7B),AV,TT2_seg06,annoyance,anger,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,8.31
+Qwen (Qwen2.5-Omni-7B),AV,TT2_seg07,anger,anger,2,anger,True,False,anger,2,1,1,0,audio,7.51
+Qwen (Qwen2.5-Omni-7B),AV,TT2_seg08,anger,anger,2,anger,True,False,anger,2,1,1,0,audio,8.7
+Qwen (Qwen2.5-Omni-7B),AV,TT2_seg09,pensiveness,sadness,1,anger,True,False,anger,2,0,0,N/A,audio,7.42
+Qwen (Qwen2.5-Omni-7B),AV,TT2_seg10,sadness,sadness,2,anticipation,True,False,anticipation,2,0,0,N/A,audio,8.86
+Qwen (Qwen2.5-Omni-7B),AV,TT3_seg01,pensiveness,sadness,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,9.44
+Qwen (Qwen2.5-Omni-7B),AV,TT3_seg02,remorse,disgust+sadness,N/A,anger,True,False,anger,2,0,0,N/A,audio,7.21
+Qwen (Qwen2.5-Omni-7B),AV,TT3_seg03,disapproval,sadness+surprise,N/A,anger,True,False,anger,2,0,0,N/A,audio,8.62
+Qwen (Qwen2.5-Omni-7B),AV,TT3_seg04,fear,fear,2,anticipation,True,False,anticipation,2,0,0,N/A,audio,8.44
+Qwen (Qwen2.5-Omni-7B),AV,TT3_seg05,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,audio,7.67
+Qwen (Qwen2.5-Omni-7B),AV,TT4_seg01,serenity,joy,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,8.27
+Qwen (Qwen2.5-Omni-7B),AV,TT4_seg02,serenity,joy,1,anticipation,True,False,anticipation,2,0,0,N/A,audio,6.6
+Qwen (Qwen2.5-Omni-7B),AV,TT5_seg01,sadness,sadness,2,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.96
+Qwen (Qwen2.5-Omni-7B),AV,TT5_seg02,sadness,sadness,2,anticipation,True,False,anticipation,2,0,0,N/A,audio,7.52
+Qwen (Qwen2.5-Omni-7B),TAV,FB3_seg01,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,14.15
+Qwen (Qwen2.5-Omni-7B),TAV,FB3_seg02,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,8.67
+Qwen (Qwen2.5-Omni-7B),TAV,FB3_seg03,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,7.99
+Qwen (Qwen2.5-Omni-7B),TAV,FB3_seg04,interest,anticipation,1,anticipation,True,False,anticipation,2,0,1,1,text,9.64
+Qwen (Qwen2.5-Omni-7B),TAV,FB3_seg05,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,8.06
+Qwen (Qwen2.5-Omni-7B),TAV,FB3_seg06,distraction,surprise,1,anticipation,True,False,anticipation,2,0,0,N/A,text,9.79
+Qwen (Qwen2.5-Omni-7B),TAV,FB3_seg07,admiration,trust,3,anticipation,True,False,anticipation,2,0,0,N/A,text,9.28
+Qwen (Qwen2.5-Omni-7B),TAV,FB3_seg08,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,10.63
+Qwen (Qwen2.5-Omni-7B),TAV,FB3_seg09,anticipation,anticipation,2,anticipation,True,False,anticipation,2,1,1,0,text,8.62
+Qwen (Qwen2.5-Omni-7B),TAV,FB3_seg10,annoyance,anger,1,anger,True,False,anger,2,0,1,1,text,8.02
+Qwen (Qwen2.5-Omni-7B),TAV,FB3_seg11,annoyance,anger,1,anticipation,True,False,anticipation,2,0,0,N/A,text,8.61
+Qwen (Qwen2.5-Omni-7B),TAV,FB3_seg12,annoyance,anger,1,anger,True,False,anger,2,0,1,1,text,7.03
+Qwen (Qwen2.5-Omni-7B),TAV,FB5_seg01,serenity,joy,1,anticipation,True,False,anticipation,2,0,0,N/A,text,9.31
+Qwen (Qwen2.5-Omni-7B),TAV,FB5_seg02,contempt,anger+disgust,N/A,sadness,True,False,sadness,2,0,0,N/A,text,8.72
+Qwen (Qwen2.5-Omni-7B),TAV,FB5_seg03,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,8.61
+Qwen (Qwen2.5-Omni-7B),TAV,FB5_seg04,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,9.12
+Qwen (Qwen2.5-Omni-7B),TAV,FB5_seg05,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,7.04
+Qwen (Qwen2.5-Omni-7B),TAV,FB5_seg06,apprehension,fear,1,invalid,False,False,INVALID,N/A,0,0,N/A,text,7.15
+Qwen (Qwen2.5-Omni-7B),TAV,FB6_seg01,joy,joy,2,trust,True,False,trust,2,0,0,N/A,text,9.38
+Qwen (Qwen2.5-Omni-7B),TAV,FB6_seg02,trust,trust,2,trust,True,False,trust,2,1,1,0,text,6.89
+Qwen (Qwen2.5-Omni-7B),TAV,FB6_seg03,admiration,trust,3,anticipation,True,False,anticipation,2,0,0,N/A,text,8.92
+Qwen (Qwen2.5-Omni-7B),TAV,FB6_seg04,disapproval,sadness+surprise,N/A,sadness,True,False,sadness,2,0,1,N/A,text,6.49
+Qwen (Qwen2.5-Omni-7B),TAV,FB6_seg05,joy,joy,2,trust,True,False,trust,2,0,0,N/A,text,7.77
+Qwen (Qwen2.5-Omni-7B),TAV,FB6_seg06,contempt,anger+disgust,N/A,sadness,True,False,sadness,2,0,0,N/A,text,6.64
+Qwen (Qwen2.5-Omni-7B),TAV,FB6_seg07,contempt,anger+disgust,N/A,anticipation,True,False,anticipation,2,0,0,N/A,text,10.43
+Qwen (Qwen2.5-Omni-7B),TAV,FB6_seg08,annoyance,anger,1,anger,True,False,anger,2,0,1,1,text,6.73
+Qwen (Qwen2.5-Omni-7B),TAV,FB7_seg01,love,joy+trust,N/A,trust,True,False,trust,2,0,1,N/A,text,8.39
+Qwen (Qwen2.5-Omni-7B),TAV,FB7_seg02,admiration,trust,3,anticipation,True,False,anticipation,2,0,0,N/A,text,7.47
+Qwen (Qwen2.5-Omni-7B),TAV,FB7_seg03,trust,trust,2,trust,True,False,trust,2,1,1,0,text,8.35
+Qwen (Qwen2.5-Omni-7B),TAV,FB7_seg04,trust,trust,2,trust,True,False,trust,2,1,1,0,text,8.16
+Qwen (Qwen2.5-Omni-7B),TAV,FB7_seg05,trust,trust,2,anticipation,True,False,anticipation,2,0,0,N/A,text,9.58
+Qwen (Qwen2.5-Omni-7B),TAV,FB7_seg06,optimism,anticipation+joy,N/A,anger,True,False,anger,2,0,0,N/A,text,9.32
+Qwen (Qwen2.5-Omni-7B),TAV,FB7_seg07,contempt,anger+disgust,N/A,anticipation,True,False,anticipation,2,0,0,N/A,text,8.24
+Qwen (Qwen2.5-Omni-7B),TAV,FB7_seg08,optimism,anticipation+joy,N/A,anger,True,False,anger,2,0,0,N/A,text,6.68
+Qwen (Qwen2.5-Omni-7B),TAV,FB8_seg01,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,9.23
+Qwen (Qwen2.5-Omni-7B),TAV,FB8_seg02,trust,trust,2,anticipation,True,False,anticipation,2,0,0,N/A,text,8.77
+Qwen (Qwen2.5-Omni-7B),TAV,FB8_seg03,interest,anticipation,1,anticipation,True,False,anticipation,2,0,1,1,text,8.66
+Qwen (Qwen2.5-Omni-7B),TAV,FB8_seg04,apprehension,fear,1,anticipation,True,False,anticipation,2,0,0,N/A,text,8.2
+Qwen (Qwen2.5-Omni-7B),TAV,FB8_seg05,trust,trust,2,trust,True,False,trust,2,1,1,0,text,6.67
+Qwen (Qwen2.5-Omni-7B),TAV,FB8_seg06,trust,trust,2,anticipation,True,False,anticipation,2,0,0,N/A,text,8.85
+Qwen (Qwen2.5-Omni-7B),TAV,FB8_seg07,trust,trust,2,anticipation,True,False,anticipation,2,0,0,N/A,text,9.33
+Qwen (Qwen2.5-Omni-7B),TAV,FB8_seg08,acceptance,trust,1,anticipation,True,False,anticipation,2,0,0,N/A,text,7.66
+Qwen (Qwen2.5-Omni-7B),TAV,FB8_seg09,acceptance,trust,1,trust,True,False,trust,2,0,1,1,text,7.26
+Qwen (Qwen2.5-Omni-7B),TAV,FB8_seg10,optimism,anticipation+joy,N/A,anger,True,False,anger,2,0,0,N/A,text,8.02
+Qwen (Qwen2.5-Omni-7B),TAV,FB8_seg11,optimism,anticipation+joy,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,6.88
+Qwen (Qwen2.5-Omni-7B),TAV,FB8_seg12,contempt,anger+disgust,N/A,anger,True,False,anger,2,0,1,N/A,text,6.87
+Qwen (Qwen2.5-Omni-7B),TAV,TT1_seg01,contempt,anger+disgust,N/A,anger,True,False,anger,2,0,1,N/A,text,8.14
+Qwen (Qwen2.5-Omni-7B),TAV,TT1_seg02,disgust,disgust,2,trust,True,False,trust,2,0,0,N/A,text,7.77
+Qwen (Qwen2.5-Omni-7B),TAV,TT1_seg03,aggressiveness,anger+anticipation,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,8.86
+Qwen (Qwen2.5-Omni-7B),TAV,TT1_seg04,aggressiveness,anger+anticipation,N/A,anticipation,True,False,anticipation,2,0,1,N/A,text,8.47
+Qwen (Qwen2.5-Omni-7B),TAV,TT2_seg01,pensiveness,sadness,1,anticipation,True,False,anticipation,2,0,0,N/A,text,8.91
+Qwen (Qwen2.5-Omni-7B),TAV,TT2_seg02,pensiveness,sadness,1,anticipation,True,False,anticipation,2,0,0,N/A,text,8.1
+Qwen (Qwen2.5-Omni-7B),TAV,TT2_seg03,contempt,anger+disgust,N/A,anticipation,True,False,anticipation,2,0,0,N/A,text,11.41
+Qwen (Qwen2.5-Omni-7B),TAV,TT2_seg04,optimism,anticipation+joy,N/A,anger,True,False,anger,2,0,0,N/A,text,10.26
+Qwen (Qwen2.5-Omni-7B),TAV,TT2_seg05,anger,anger,2,anticipation,True,False,anticipation,2,0,0,N/A,text,9.6
+Qwen (Qwen2.5-Omni-7B),TAV,TT2_seg06,annoyance,anger,1,sadness,True,False,sadness,2,0,0,N/A,text,7.87
+Qwen (Qwen2.5-Omni-7B),TAV,TT2_seg07,anger,anger,2,anger,True,False,anger,2,1,1,0,text,8.51
+Qwen (Qwen2.5-Omni-7B),TAV,TT2_seg08,anger,anger,2,anticipation,True,False,anticipation,2,0,0,N/A,text,8.19
+Qwen (Qwen2.5-Omni-7B),TAV,TT2_seg09,pensiveness,sadness,1,anticipation,True,False,anticipation,2,0,0,N/A,text,9.35
+Qwen (Qwen2.5-Omni-7B),TAV,TT2_seg10,sadness,sadness,2,anticipation,True,False,anticipation,2,0,0,N/A,text,8.75
+Qwen (Qwen2.5-Omni-7B),TAV,TT3_seg01,pensiveness,sadness,1,sadness,True,False,sadness,2,0,1,1,text,8.05
+Qwen (Qwen2.5-Omni-7B),TAV,TT3_seg02,remorse,disgust+sadness,N/A,anger,True,False,anger,2,0,0,N/A,text,8.71
+Qwen (Qwen2.5-Omni-7B),TAV,TT3_seg03,disapproval,sadness+surprise,N/A,anger,True,False,anger,2,0,0,N/A,text,7.66
+Qwen (Qwen2.5-Omni-7B),TAV,TT3_seg04,fear,fear,2,sadness,True,False,sadness,2,0,0,N/A,text,8.4
+Qwen (Qwen2.5-Omni-7B),TAV,TT3_seg05,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,6.89
+Qwen (Qwen2.5-Omni-7B),TAV,TT4_seg01,serenity,joy,1,serenity,True,False,joy,1,1,1,0,text,9.3
+Qwen (Qwen2.5-Omni-7B),TAV,TT4_seg02,serenity,joy,1,anticipation,True,False,anticipation,2,0,0,N/A,text,7.56
+Qwen (Qwen2.5-Omni-7B),TAV,TT5_seg01,sadness,sadness,2,anticipation,True,False,anticipation,2,0,0,N/A,text,8.93
+Qwen (Qwen2.5-Omni-7B),TAV,TT5_seg02,sadness,sadness,2,sadness,True,False,sadness,2,1,1,0,text,6.24

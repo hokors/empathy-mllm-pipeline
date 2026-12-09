@@ -5,7 +5,7 @@ import json
 import os
 import time
 
-COLUMNS = ["video_id", "type", "candidate", "seg_idx", "start", "end", "model", "model_id", "mode", "label", "petal_id",
+COLUMNS = ["video_id", "platform", "source_video", "segment", "type", "seg_idx", "start", "end", "model", "model_id", "mode", "label", "is_dyad", "petal_id",
            "petal", "level", "main_modality", "modality_valid", "valid", "explanation", "latency_s", "input_tokens", "output_tokens", "error", "raw_output"]
 
 

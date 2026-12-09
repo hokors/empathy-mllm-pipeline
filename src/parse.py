@@ -1,7 +1,7 @@
 import json
 import re
 
-from .labels import level_of, normalize, normalize_modality, petal_id_of, petal_of
+from .labels import is_dyad, level_of, normalize, normalize_modality, petal_id_of, petal_of
 from .prompts import allowed_modalities
 
 
@@ -21,9 +21,10 @@ def _extract_json(raw):
 
 
 def parse_output(raw, mode):
-    """-> dict(label, petal_id, petal, level, main_modality, modality_valid, explanation, valid).
+    """-> dict(label, is_dyad, petal_id, petal, level, main_modality, modality_valid, explanation, valid).
 
-    label == 'INVALID' if not one of the 24 labels.
+    label == 'INVALID' if not one of the 32 labels. For a dyad: is_dyad True, petal 'disgust+anger',
+    petal_id '5+6', level None (dyads have no intensity).
     main_modality == 'INVALID' if missing or not text/audio/video. modality_valid is False when the model
     names an input it was not given in this mode (e.g. "video" in TA): a hallucination signal for scoring.
     """
@@ -37,6 +38,7 @@ def parse_output(raw, mode):
         explanation = str(obj.get("explanation", "")).strip()
     return {
         "label": label or "INVALID",
+        "is_dyad": is_dyad(label),
         "petal_id": petal_id_of(label),
         "petal": petal_of(label),
         "level": level_of(label),

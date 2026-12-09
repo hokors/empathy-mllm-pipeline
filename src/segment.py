@@ -66,7 +66,9 @@ def main():
         rows += segment_video(v.video_id, src, p(cfg["paths"]["segments_dir"]),
                               s["seconds"], s["min_last_seconds"], s["frames_per_segment"])
     out = pd.DataFrame(rows)
-    out = out.merge(videos[["video_id", "type", "candidate"]], on="video_id", how="left")
+    out["segment"] = [f"seg{i + 1:02d}" for i in out["seg_idx"]]
+    extra = [c for c in ("platform", "source_video", "type") if c in videos.columns]
+    out = out.merge(videos[["video_id"] + extra], on="video_id", how="left")
     out.to_csv(p(cfg["paths"]["segments_csv"]), index=False)
     print(f"{len(out)} segments -> {cfg['paths']['segments_csv']}")
 

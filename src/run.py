@@ -91,7 +91,7 @@ def main():
                 inputs = build_inputs(seg, mode)
                 prompt = build_prompt(mode, seg["text"])
                 res, err = call_with_retry(model, prompt, inputs, mode, cfg["run"]["max_retries"], cfg["run"]["retry_base_seconds"])
-                rec = {k: seg[k] for k in ("video_id", "type", "candidate", "seg_idx", "start", "end")}
+                rec = {k: seg.get(k) for k in ("video_id", "platform", "source_video", "segment", "type", "seg_idx", "start", "end")}
                 rec.update(model=mname, mode=mode, error=err)
                 if res is not None:
                     rec.update(parse_output(res.text, mode), model_id=res.model_id, raw_output=res.text, latency_s=round(res.latency_s, 3),

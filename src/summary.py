@@ -1,4 +1,4 @@
-"""Quick health check of results/: valid-label rate, errors, mean latency, tokens per model x mode."""
+"""Quick health check of results/: valid-label rate, dyad usage, errors, mean latency, tokens per model x mode."""
 import json
 
 import pandas as pd
@@ -16,6 +16,7 @@ def main():
         print("no results yet")
         return
     g = df.groupby(["model", "mode"]).agg(n=("label", "size"), valid_pct=("valid", lambda s: round(100 * s.mean(), 1)),
+                                          dyad_pct=("is_dyad", lambda s: round(100 * s.fillna(False).astype(bool).mean(), 1)),
                                           modality_ok_pct=("modality_valid", lambda s: round(100 * s.fillna(False).astype(bool).mean(), 1)),
                                           errors=("error", lambda s: s.notna().sum()), mean_latency_s=("latency_s", "mean"),
                                           in_tok=("input_tokens", "sum"), out_tok=("output_tokens", "sum")).round(2)

@@ -114,6 +114,8 @@ def main():
     out.mkdir(parents=True)
     clips = load_clips(clips_root)
 
+    per_mode = sum(-(-len(c) // args.batch) for c in clips.values())
+    width = max(2, len(str(per_mode)))  # T-01 .. T-08, or T-001 .. T-073 for 1 clip per chat
     sheet, chats = [], []
     for mode in MODES:
         k = 0
@@ -121,7 +123,7 @@ def main():
             cl = clips[platform]
             for b in range(0, len(cl), args.batch):
                 k += 1
-                chat = f"{mode}-{k:02d}"
+                chat = f"{mode}-{k:0{width}d}"
                 d = out / chat
                 d.mkdir()
                 batch = [dict(c) for c in cl[b:b + args.batch]]
@@ -144,14 +146,14 @@ def main():
         w = csv.DictWriter(f, fieldnames=list(sheet[0]))
         w.writeheader()
         w.writerows(sheet)
-    checklist = "\n".join(f"[ ] {c:7} {p:8} {a} .. {z}  ({n} clips)" for c, p, a, z, n in chats)
+    checklist = "\n".join(f"[ ] {c:8} {p:8} {a} .. {z}  ({n} clips)" for c, p, a, z, n in chats)
     (out / "README.txt").write_text(
         f"Manual runs for: {args.model}   ({len(chats)} chats, {args.batch} clips per chat)\n\n"
         "For each folder below, in order:\n"
         "  1. Open a NEW chat (memory / saved info OFF). Pick the same model every time.\n"
         "  2. Open prompt.txt, copy ALL of it, paste it into the chat.\n"
         "  3. Attach every .mp3/.mp4 in the folder (T folders have none). Then send.\n"
-        "  4. Copy Gemini's whole reply into answer.txt and save. If the reply is cut off, type \"continue\"\n"
+        "  4. Copy the whole reply into answer.txt and save. If the reply is cut off, type \"continue\"\n"
         "     in the same chat and paste that part too.\n"
         "  5. Tick the box below. Write the date and exact model name at the top of answer.txt if it changed.\n\n"
         "Never put two folders in the same chat.\n\n" + checklist + "\n", encoding="utf-8")

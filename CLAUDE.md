@@ -41,6 +41,8 @@ Context for Claude Code. Put this file in the repo root (`mllm_pipeline/CLAUDE.m
 config.yaml            models, modes, segment length, Whisper, Sheets
 data/videos.csv        video_id,path,type  (see data/videos.example.csv); not needed for the group clips
 tools/import_group_clips.py  copies the group's 73 pre-cut clips + corrected transcripts into data/ (then run with --no-prepare)
+tools/make_manual_batches.py   one folder per chat for the manual app runs (prompt.txt with transcripts, files to attach, answer.txt); 10 clips/chat; AV/TAV attach the full video with sound
+tools/collect_manual_answers.py  reads the answer.txt files, checks every clip/label/modality, writes results.csv
 src/segment.py         ffmpeg -> per segment: .mp4, _muted.mp4, .wav (16 kHz mono), 5 frames
 src/transcribe.py      faster-whisper -> data/transcripts.csv (resumable)
 src/prompts.py         one shared prompt; JSON reply {"label","main_modality","explanation"}

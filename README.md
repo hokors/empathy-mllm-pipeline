@@ -27,6 +27,8 @@ Modes: `T` text | `TA` text+audio | `TV` text+video (muted) | `AV` audio+video (
 | `notebooks/qwen_omni_colab.ipynb` | runs Qwen-Omni on a Colab GPU |
 | `tools/make_dummy_data.py` | creates 2 fake videos to test everything offline |
 | `data/videos.csv` | `video_id,path,type` (only for cutting your own videos; for the group clips use `tools/import_group_clips.py` instead; see `data/videos.example.csv`; put source videos in `data/videos/`) |
+| `tools/make_manual_batches.py` | ready-made folders for the manual Gemini/ChatGPT runs: one per chat, 10 clips each, with the filled prompt and the files to attach |
+| `tools/collect_manual_answers.py` | reads the pasted replies (`answer.txt`), checks them, and writes `results.csv` in the pipeline's column format |
 
 ## Setup
 ```bash

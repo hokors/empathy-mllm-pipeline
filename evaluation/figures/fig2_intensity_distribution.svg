@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="298" viewBox="0 0 760 298">
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #111827; }.title { font-size: 15.5px; font-weight: 700; }.subtitle { font-size: 11px; fill: #4B5563; }.row-lbl { font-size: 12px; font-weight: 600; fill: #1F2937; }.note { font-size: 10.5px; fill: #4B5563; }.seg { font-size: 11px; font-weight: 700; fill: #FFFFFF; }.tick { font-size: 10.5px; fill: #6B7280; }.legend { font-size: 11px; font-weight: 600; }</style>
+<rect width="760" height="298" fill="#FFFFFF"/>
+<text x="24" y="28" class="title">Figure 2. Fine-Grained Intensity Level Distribution (Full Multimodal TAV)</text>
+<text x="24" y="46" class="subtitle">Share of 24-petal predictions across Plutchik intensity rings (Level 1 Mild, Level 2 Moderate, Level 3 Intense)</text>
+<line x1="118.0" y1="66" x2="118.0" y2="240" stroke="#E5E7EB" stroke-width="1"/>
+<text x="118.0" y="256" text-anchor="middle" class="tick">0%</text>
+<line x1="244.0" y1="66" x2="244.0" y2="240" stroke="#E5E7EB" stroke-width="1"/>
+<text x="244.0" y="256" text-anchor="middle" class="tick">25%</text>
+<line x1="370.0" y1="66" x2="370.0" y2="240" stroke="#E5E7EB" stroke-width="1"/>
+<text x="370.0" y="256" text-anchor="middle" class="tick">50%</text>
+<line x1="496.0" y1="66" x2="496.0" y2="240" stroke="#E5E7EB" stroke-width="1"/>
+<text x="496.0" y="256" text-anchor="middle" class="tick">75%</text>
+<line x1="622.0" y1="66" x2="622.0" y2="240" stroke="#E5E7EB" stroke-width="1"/>
+<text x="622.0" y="256" text-anchor="middle" class="tick">100%</text>
+<text x="108" y="105.0" text-anchor="end" class="row-lbl">Ground Truth</text>
+<rect x="118.0" y="86.0" width="246.9" height="30" fill="#60A5FA"/>
+<text x="241.4" y="105.0" text-anchor="middle" class="seg">49.0%</text>
+<rect x="364.9" y="86.0" width="226.3" height="30" fill="#2563EB"/>
+<text x="478.0" y="105.0" text-anchor="middle" class="seg">44.9%</text>
+<rect x="591.1" y="86.0" width="30.9" height="30" fill="#1E3A8A"/>
+<rect x="118" y="86.0" width="504" height="30" fill="none" stroke="#D1D5DB" stroke-width="1"/>
+<text x="632" y="105.0" class="note">n = 49 petals</text>
+<text x="108" y="159.0" text-anchor="end" class="row-lbl">Gemini</text>
+<rect x="118.0" y="140.0" width="325.7" height="30" fill="#60A5FA"/>
+<text x="280.8" y="159.0" text-anchor="middle" class="seg">64.6%</text>
+<rect x="443.7" y="140.0" width="155.1" height="30" fill="#2563EB"/>
+<text x="521.2" y="159.0" text-anchor="middle" class="seg">30.8%</text>
+<rect x="598.8" y="140.0" width="23.3" height="30" fill="#1E3A8A"/>
+<rect x="118" y="140.0" width="504" height="30" fill="none" stroke="#D1D5DB" stroke-width="1"/>
+<text x="632" y="159.0" class="note">Gap = 0.4 (n=30)</text>
+<text x="108" y="213.0" text-anchor="end" class="row-lbl">Qwen</text>
+<rect x="118.0" y="194.0" width="7.4" height="30" fill="#60A5FA"/>
+<rect x="125.4" y="194.0" width="496.6" height="30" fill="#2563EB"/>
+<text x="373.7" y="213.0" text-anchor="middle" class="seg">98.5%</text>
+<rect x="118" y="194.0" width="504" height="30" fill="none" stroke="#D1D5DB" stroke-width="1"/>
+<text x="632" y="213.0" class="note">Gap = 0.45 (n=20)</text>
+<rect x="118" y="273" width="12" height="11" rx="2" fill="#60A5FA"/>
+<text x="135" y="282" class="legend">Level 1 (Mild)</text>
+<rect x="268" y="273" width="12" height="11" rx="2" fill="#2563EB"/>
+<text x="285" y="282" class="legend">Level 2 (Moderate)</text>
+<rect x="418" y="273" width="12" height="11" rx="2" fill="#1E3A8A"/>
+<text x="435" y="282" class="legend">Level 3 (Intense)</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440">
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #111827; }.title { font-size: 15.5px; font-weight: 700; }.subtitle { font-size: 11px; fill: #4B5563; }.axis-label { font-size: 11.5px; font-weight: 600; fill: #374151; }.tick { font-size: 10.5px; fill: #4B5563; }.val { font-size: 10px; font-weight: 700; }.legend { font-size: 10.5px; font-weight: 600; }</style>
+<rect width="760" height="440" fill="#FFFFFF"/>
+<text x="64" y="28" class="title">Figure 1. Modality Ablation: Petal/Group Match Accuracy Across 5 Modes</text>
+<text x="64" y="46" class="subtitle">Evaluated on n = 69 valid Philippine political vox-pop clips (32-label Plutchik taxonomy with dyad overlap)</text>
+<line x1="64" y1="358.0" x2="736" y2="358.0" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="56" y="361.5" text-anchor="end" class="tick">0%</text>
+<line x1="64" y1="300.8" x2="736" y2="300.8" stroke="#E5E7EB" stroke-width="1"/>
+<text x="56" y="304.3" text-anchor="end" class="tick">20%</text>
+<line x1="64" y1="243.6" x2="736" y2="243.6" stroke="#E5E7EB" stroke-width="1"/>
+<text x="56" y="247.1" text-anchor="end" class="tick">40%</text>
+<line x1="64" y1="186.4" x2="736" y2="186.4" stroke="#E5E7EB" stroke-width="1"/>
+<text x="56" y="189.9" text-anchor="end" class="tick">60%</text>
+<line x1="64" y1="129.2" x2="736" y2="129.2" stroke="#E5E7EB" stroke-width="1"/>
+<text x="56" y="132.7" text-anchor="end" class="tick">80%</text>
+<line x1="64" y1="72.0" x2="736" y2="72.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="56" y="75.5" text-anchor="end" class="tick">100%</text>
+<text x="18" y="215.0" text-anchor="middle" class="axis-label" transform="rotate(-90 18 215.0)">Petal / Group Match Accuracy (%)</text>
+<rect x="84.8" y="154.9" width="44.4" height="203.1" rx="3" fill="#2563EB"/>
+<text x="107.0" y="149.9" text-anchor="middle" class="val" fill="#2563EB">71.0%</text>
+<rect x="133.2" y="225.4" width="44.4" height="132.6" rx="3" fill="#EA580C"/>
+<text x="155.4" y="220.4" text-anchor="middle" class="val" fill="#EA580C">46.4%</text>
+<text x="131.2" y="378" text-anchor="middle" class="axis-label">T</text>
+<rect x="219.2" y="159.0" width="44.4" height="199.0" rx="3" fill="#2563EB"/>
+<text x="241.4" y="154.0" text-anchor="middle" class="val" fill="#2563EB">69.6%</text>
+<rect x="267.6" y="217.1" width="44.4" height="140.9" rx="3" fill="#EA580C"/>
+<text x="289.8" y="212.1" text-anchor="middle" class="val" fill="#EA580C">49.3%</text>
+<text x="265.6" y="378" text-anchor="middle" class="axis-label">TA</text>
+<rect x="353.6" y="163.2" width="44.4" height="194.8" rx="3" fill="#2563EB"/>
+<text x="375.8" y="158.2" text-anchor="middle" class="val" fill="#2563EB">68.1%</text>
+<rect x="402.0" y="241.9" width="44.4" height="116.1" rx="3" fill="#EA580C"/>
+<text x="424.2" y="236.9" text-anchor="middle" class="val" fill="#EA580C">40.6%</text>
+<text x="400.0" y="378" text-anchor="middle" class="axis-label">TV</text>
+<rect x="488.0" y="229.5" width="44.4" height="128.5" rx="3" fill="#2563EB"/>
+<text x="510.2" y="224.5" text-anchor="middle" class="val" fill="#2563EB">44.9%</text>
+<rect x="536.4" y="275.1" width="44.4" height="82.9" rx="3" fill="#EA580C"/>
+<text x="558.6" y="270.1" text-anchor="middle" class="val" fill="#EA580C">29.0%</text>
+<text x="534.4" y="378" text-anchor="middle" class="axis-label">AV</text>
+<rect x="622.4" y="171.5" width="44.4" height="186.5" rx="3" fill="#2563EB"/>
+<text x="644.6" y="166.5" text-anchor="middle" class="val" fill="#2563EB">65.2%</text>
+<rect x="670.8" y="237.8" width="44.4" height="120.2" rx="3" fill="#EA580C"/>
+<text x="693.0" y="232.8" text-anchor="middle" class="val" fill="#EA580C">42.0%</text>
+<text x="668.8" y="378" text-anchor="middle" class="axis-label">TAV</text>
+<text x="400.0" y="402" text-anchor="middle" class="axis-label">Input Modality Configuration</text>
+<rect x="64" y="417" width="11" height="11" rx="2" fill="#2563EB"/>
+<text x="80" y="426" class="legend">Gemini (TAV − T: -5.8 pp)</text>
+<rect x="289" y="417" width="11" height="11" rx="2" fill="#EA580C"/>
+<text x="305" y="426" class="legend">Qwen (TAV − T: -4.3 pp)</text>
+</svg>

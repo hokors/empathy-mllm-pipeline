@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="410" viewBox="0 0 760 410">
+<style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #111827; }.title { font-size: 15px; font-weight: 700; }.panel-title { font-size: 12px; font-weight: 700; fill: #1F2937; }.axis-label { font-size: 11px; font-weight: 600; fill: #374151; }.tick { font-size: 10px; fill: #4B5563; }.val { font-size: 9.5px; font-weight: 700; }.seg { font-size: 10px; font-weight: 700; fill: #FFFFFF; }.legend { font-size: 10.5px; font-weight: 600; }</style>
+<rect width="760" height="410" fill="#FFFFFF"/>
+<text x="24" y="28" class="title">Figure 3. Modality Reliance (TAV) and Inference Latency Across Input Modes</text>
+<text x="54" y="58" class="panel-title">(A) Primary Modality in TAV (%)</text>
+<line x1="54" y1="323.0" x2="334" y2="323.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="48" y="326.5" text-anchor="end" class="tick">0%</text>
+<line x1="54" y1="261.8" x2="334" y2="261.8" stroke="#E5E7EB" stroke-width="1"/>
+<text x="48" y="265.2" text-anchor="end" class="tick">25%</text>
+<line x1="54" y1="200.5" x2="334" y2="200.5" stroke="#E5E7EB" stroke-width="1"/>
+<text x="48" y="204.0" text-anchor="end" class="tick">50%</text>
+<line x1="54" y1="139.2" x2="334" y2="139.2" stroke="#E5E7EB" stroke-width="1"/>
+<text x="48" y="142.8" text-anchor="end" class="tick">75%</text>
+<line x1="54" y1="78.0" x2="334" y2="78.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="48" y="81.5" text-anchor="end" class="tick">100%</text>
+<rect x="88.0" y="117.1" width="72.0" height="205.9" fill="#2563EB"/>
+<text x="124.0" y="223.5" text-anchor="middle" class="seg">84.1%</text>
+<rect x="88.0" y="95.7" width="72.0" height="21.3" fill="#F59E0B"/>
+<text x="124.0" y="109.9" text-anchor="middle" class="seg">8.7%</text>
+<rect x="88.0" y="78.0" width="72.0" height="17.8" fill="#10B981"/>
+<text x="124.0" y="341" text-anchor="middle" class="axis-label">Gemini</text>
+<rect x="228.0" y="78.0" width="72.0" height="245.0" fill="#2563EB"/>
+<text x="264.0" y="204.0" text-anchor="middle" class="seg">100.0%</text>
+<text x="264.0" y="341" text-anchor="middle" class="axis-label">Qwen</text>
+<rect x="54" y="380" width="11" height="11" rx="2" fill="#2563EB"/>
+<text x="69" y="389" class="legend">Text</text>
+<rect x="132" y="380" width="11" height="11" rx="2" fill="#F59E0B"/>
+<text x="147" y="389" class="legend">Audio</text>
+<rect x="210" y="380" width="11" height="11" rx="2" fill="#10B981"/>
+<text x="225" y="389" class="legend">Video</text>
+<text x="408" y="58" class="panel-title">(B) Mean Inference Latency (s/clip)</text>
+<line x1="408" y1="323.0" x2="732" y2="323.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="402" y="326.5" text-anchor="end" class="tick">0s</text>
+<line x1="408" y1="274.0" x2="732" y2="274.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="402" y="277.5" text-anchor="end" class="tick">2s</text>
+<line x1="408" y1="225.0" x2="732" y2="225.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="402" y="228.5" text-anchor="end" class="tick">4s</text>
+<line x1="408" y1="176.0" x2="732" y2="176.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="402" y="179.5" text-anchor="end" class="tick">6s</text>
+<line x1="408" y1="127.0" x2="732" y2="127.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="402" y="130.5" text-anchor="end" class="tick">8s</text>
+<line x1="408" y1="78.0" x2="732" y2="78.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="402" y="81.5" text-anchor="end" class="tick">10s</text>
+<text x="430.0" y="341" text-anchor="middle" class="axis-label">T</text>
+<text x="500.0" y="341" text-anchor="middle" class="axis-label">TA</text>
+<text x="570.0" y="341" text-anchor="middle" class="axis-label">TV</text>
+<text x="640.0" y="341" text-anchor="middle" class="axis-label">AV</text>
+<text x="710.0" y="341" text-anchor="middle" class="axis-label">TAV</text>
+<polyline fill="none" stroke="#2563EB" stroke-width="2.4" points="430.0,283.3 500.0,273.9 570.0,258.3 640.0,256.2 710.0,256.7"/>
+<circle cx="430.0" cy="283.3" r="4" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.3"/>
+<text x="430.0" y="275.3" text-anchor="middle" class="val" fill="#2563EB">1.62s</text>
+<circle cx="500.0" cy="273.9" r="4" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.3"/>
+<text x="500.0" y="265.9" text-anchor="middle" class="val" fill="#2563EB">2.00s</text>
+<circle cx="570.0" cy="258.3" r="4" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.3"/>
+<text x="570.0" y="250.3" text-anchor="middle" class="val" fill="#2563EB">2.64s</text>
+<circle cx="640.0" cy="256.2" r="4" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.3"/>
+<text x="640.0" y="248.2" text-anchor="middle" class="val" fill="#2563EB">2.73s</text>
+<circle cx="710.0" cy="256.7" r="4" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.3"/>
+<text x="710.0" y="248.7" text-anchor="middle" class="val" fill="#2563EB">2.71s</text>
+<polyline fill="none" stroke="#EA580C" stroke-width="2.4" points="430.0,187.6 500.0,183.0 570.0,131.6 640.0,131.1 710.0,116.3"/>
+<circle cx="430.0" cy="187.6" r="4" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.3"/>
+<text x="430.0" y="179.6" text-anchor="middle" class="val" fill="#EA580C">5.53s</text>
+<circle cx="500.0" cy="183.0" r="4" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.3"/>
+<text x="500.0" y="175.0" text-anchor="middle" class="val" fill="#EA580C">5.71s</text>
+<circle cx="570.0" cy="131.6" r="4" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.3"/>
+<text x="570.0" y="123.6" text-anchor="middle" class="val" fill="#EA580C">7.81s</text>
+<circle cx="640.0" cy="131.1" r="4" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.3"/>
+<text x="640.0" y="123.1" text-anchor="middle" class="val" fill="#EA580C">7.83s</text>
+<circle cx="710.0" cy="116.3" r="4" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.3"/>
+<text x="710.0" y="108.3" text-anchor="middle" class="val" fill="#EA580C">8.44s</text>
+<rect x="408" y="380" width="11" height="11" rx="2" fill="#2563EB"/>
+<text x="423" y="389" class="legend">Gemini</text>
+<rect x="508" y="380" width="11" height="11" rx="2" fill="#EA580C"/>
+<text x="523" y="389" class="legend">Qwen</text>
+</svg>

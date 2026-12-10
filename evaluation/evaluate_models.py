@@ -51,7 +51,7 @@ TYPO_MAP = {
 MODEL_FILES = [
     ("Gemini (Neon 4)", MANUAL_DIR / "gemini.csv"),
     ("Qwen (Qwen2.5-Omni-7B)", MANUAL_DIR / "qwen.csv"),
-    ("GPT-6 Instant", MANUAL_DIR / "gpt.csv"),
+    ("MLLM 3", MANUAL_DIR / "mllm3.csv"),
 ]
 
 

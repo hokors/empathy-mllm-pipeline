@@ -51,7 +51,7 @@ TYPO_MAP = {
 MODEL_FILES = [
     ("Gemini (Neon 4)", MANUAL_DIR / "gemini.csv"),
     ("Qwen (Qwen2.5-Omni-7B)", MANUAL_DIR / "qwen.csv"),
-    ("MLLM 3", MANUAL_DIR / "mllm3.csv"),
+    ("AffectGPT", MANUAL_DIR / "affectgpt.csv"),
 ]
 
 
@@ -137,7 +137,6 @@ def main():
     c1_rows = []
     c2_rows = []
     c3_rows = []
-    c4_rows = []
     c5_rows = []
     summary_tav_rows = []
     support_rows = []
@@ -189,7 +188,7 @@ def main():
                     signed_gaps.append(p["level"] - g["level"])
                     gap_val = gv
 
-                lat_str = (r.get("latency_s_per_clip") or "").strip()
+                lat_str = (r.get("latency_s_per_clip") or r.get("latency_s") or "").strip()
                 if lat_str:
                     lats.append(float(lat_str))
 
@@ -215,20 +214,6 @@ def main():
                     "main_modality": mm,
                     "latency_s_per_clip": lat_str,
                 })
-
-                if m == "TAV":
-                    c4_rows.append({
-                        "model": model_name,
-                        "clip_id": cid,
-                        "gt_label": g["label"],
-                        "pred_label": p["label"],
-                        "exact_match": ex,
-                        "petal_match": pt,
-                        "main_modality": mm,
-                        "explanation": r.get("explanation", ""),
-                        "hallucinated": "",
-                        "notes": "",
-                    })
 
             n = len(sub)
             exact_acc = round(exact_hits / n * 100, 2)
@@ -294,7 +279,6 @@ def main():
                     "avg_intensity_gap": round(statistics.mean(gaps), 3) if n_gaps else "N/A",
                     "intensity_gap_n": n_gaps,
                     "dyad_usage_pct": round(dyad_cnt / n * 100, 2),
-                    "hallucination_rate_pct": "TBD",
                     "avg_latency_s": round(mean_lat, 3) if mean_lat is not None else "N/A",
                 })
 
@@ -315,7 +299,11 @@ def main():
         for row in c5_rows:
             if row["model"] == model_name and row["mean_latency_s"] != "N/A" and t_lat:
                 row["overhead_vs_T_pct"] = round((row["mean_latency_s"] - t_lat) / t_lat * 100, 2)
-        all_lats = [float(r["latency_s_per_clip"]) for r in valid_rows if (r.get("latency_s_per_clip") or "").strip()]
+        all_lats = [
+            float((r.get("latency_s_per_clip") or r.get("latency_s") or "").strip())
+            for r in valid_rows
+            if (r.get("latency_s_per_clip") or r.get("latency_s") or "").strip()
+        ]
         c5_rows.append({
             "model": model_name,
             "mode": "ALL",
@@ -416,7 +404,6 @@ def main():
         write_csv("01_criterion1_discrete_classification.csv", list(c1_rows[0].keys()), c1_rows),
         write_csv("02_criterion2_intensity_sensitivity.csv", list(c2_rows[0].keys()), c2_rows),
         write_csv("03_criterion3_modality_ablation.csv", list(c3_rows[0].keys()), c3_rows),
-        write_csv("04_criterion4_hallucination_audit_template.csv", list(c4_rows[0].keys()), c4_rows),
         write_csv("05_criterion5_inference_efficiency.csv", list(c5_rows[0].keys()), c5_rows),
         write_csv("06_summary_table_TAV.csv", list(summary_tav_rows[0].keys()), summary_tav_rows),
         write_csv("07_supporting_modality_reliance_and_flips.csv", list(support_rows[0].keys()), support_rows),

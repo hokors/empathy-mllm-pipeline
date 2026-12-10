@@ -62,6 +62,7 @@ To avoid committing large media files to GitHub, the curated raw video segments,
 
 | Path | Description |
 | --- | --- |
+| `ANNOTATION_GUIDELINES.md` | Full 32-label Plutchik coding scheme, Filipino cultural display-rule guidance, exclusion criteria, consensus protocol, and model scoring rules. |
 | `manual_results/annotated_dataset_facebook - annotated_dataset_facebook.csv` | 5-rater individual labels and consensus `final_label` for the 49 Facebook clips (46 valid, 3 excluded). |
 | `manual_results/annotated_dataset_tiktok - annotated_dataset_tiktok.csv` | 5-rater individual labels and consensus `final_label` for the 24 TikTok clips (23 valid, 1 excluded). |
 | `manual_results/gemini.csv`, `gemini_run_sheet.csv` | Complete Gemini (`4 Neon`) outputs across all 73 clips × 5 modes (365 runs), including `chat_latency_s` and `latency_s_per_clip`. |

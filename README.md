@@ -13,19 +13,18 @@
 
 ## 1. Project Overview
 
-This repository contains the experimental pipeline, annotation data, model outputs, evaluation scripts, and visualization code for our Empathic Computing study comparing **three general-purpose Multimodal Large Language Models (MLLMs)** on emotion recognition and intensity analysis in **unscripted Philippine political street interviews (vox-pop clips)**.
+This repository contains the experimental pipeline, annotation data, model outputs, evaluation scripts, and visualization code for our Empathic Computing study comparing **general-purpose Multimodal Large Language Models (MLLMs)** on emotion recognition and intensity analysis in **unscripted Philippine political street interviews (vox-pop clips)**.
 
 ### Research Focus
 General-purpose MLLMs are increasingly used for affective computing, yet little is known about how well they handle noisy, unscripted Filipino/Taglish speech and local cultural display rules—such as *ngiting-alangan* (nervous or polite smiling during criticism), *hiya*, and *pakikisama*. Our study investigates:
 1. How accurately general-purpose MLLMs classify fine-grained emotions and intensity levels in Filipino political vox-pop clips.
 2. Whether combining text, audio, and video yields positive cross-modal fusion gain over transcripts alone.
-3. How models compare on reasoning groundedness (hallucination rate) and inference efficiency (latency).
+3. How models compare on inference efficiency (latency) and modality reliance.
 
 ### Experimental Design
 - **Models Evaluated:**
   1. **Gemini (`4 Neon (Deeper analysis), thinking Low`)** — manual batched web runs (`manual_results/gemini.csv`)
   2. **Qwen (`Qwen2.5-Omni-7B`, NF4 4-bit quantized, greedy)** — Kaggle 2× T4 GPU runs (`manual_results/qwen.csv`)
-  3. **MLLM 3** — *pending final model selection and run*
 - **Five Input Modalities per Clip:**
   - `T` — Transcript only (`.txt`)
   - `TA` — Transcript + Audio (`.mp3`/`.wav`)
@@ -35,12 +34,11 @@ General-purpose MLLMs are increasingly used for affective computing, yet little 
 - **Emotion Taxonomy (Plutchik's 32-Label Wheel):**
   - **24 Petal Labels** (8 emotion families × 3 intensity levels: `1 = Mild`, `2 = Moderate`, `3 = Intense`)
   - **8 Compound Dyads** (*optimism*, *love*, *submission*, *awe*, *disapproval*, *remorse*, *contempt*, *aggressiveness*; adjacent petal pairs with no intensity level)
-- **Five Comparative Criteria:**
+- **Four Comparative Criteria:**
   1. **Discrete Classification Performance:** Exact Match Accuracy, Petal/Group Match Accuracy (with dyad overlap), and Macro F1-Score.
   2. **Fine-Grained Intensity Sensitivity:** Average Intensity Gap (`|Pred_Level - GT_Level|`) on matched non-dyad petal predictions, plus Level 1/2/3 distribution.
   3. **Cross-Modal Fusion Gain (Modality Ablation):** Petal/Group Accuracy across `T`, `TA`, `TV`, `AV`, and `TAV`, measuring `TAV − T`.
-  4. **Cross-Modal Groundedness (Hallucination Rate):** Manual binary (`1/0`) audit of fabricated visual, vocal, or textual cues on `TAV` explanations.
-  5. **Inference Efficiency:** Average latency per clip (`seconds/clip`) across modes.
+  4. **Inference Efficiency:** Average latency per clip (`seconds/clip`) across modes.
 
 ---
 
@@ -143,25 +141,23 @@ Running `evaluation/evaluate_models.py` produces the 9 structured CSVs in `evalu
 
 ### Current Full-Multimodal (`TAV`) Summary (69 Valid Clips)
 
-| Metric | Gemini (`4 Neon`) | Qwen (`Qwen2.5-Omni-7B`) | MLLM 3 |
-| --- | :---: | :---: | :---: |
-| Format Adherence | 100.0% | 98.6% | Pending |
-| Exact Accuracy | 30.4% | 15.9% | Pending |
-| Petal Accuracy (`TAV`) | 65.2% | 42.0% | Pending |
-| Petal Accuracy (`T` Only) | 71.0% | 46.4% | Pending |
-| Fusion Gain (`TAV − T`) | −5.8% | −4.3% | Pending |
-| Macro F1 | 0.183 | 0.070 | Pending |
-| Avg. Intensity Gap (Matched) | 0.40 (30 clips) | 0.45 (20 clips) | Pending |
-| Dyad Usage (GT = 29.0%) | 5.8% | 0.0% | Pending |
-| Hallucination Rate (`TAV`) | Pending manual audit | Pending manual audit | Pending |
-| Avg. Latency (`TAV`, s/clip) | 2.71 s | 8.44 s | Pending |
+| Metric | Gemini (`4 Neon`) | Qwen (`Qwen2.5-Omni-7B`) |
+| --- | :---: | :---: |
+| Format Adherence | 100.0% | 98.6% |
+| Exact Accuracy | 30.4% | 15.9% |
+| Petal Accuracy (`TAV`) | 65.2% | 42.0% |
+| Petal Accuracy (`T` Only) | 71.0% | 46.4% |
+| Fusion Gain (`TAV − T`) | −5.8% | −4.3% |
+| Macro F1 | 0.183 | 0.070 |
+| Avg. Intensity Gap (Matched) | 0.40 (30 clips) | 0.45 (20 clips) |
+| Dyad Usage (GT = 29.0%) | 5.8% | 0.0% |
+| Avg. Latency (`TAV`, s/clip) | 2.71 s | 8.44 s |
 
 ---
 
 ## 7. Known Limitations, Ethics, and AI Use Declaration
 
-### Known Limitations & Pending Components
-- **Pending Runs:** MLLM 3 and manual Criterion 4 hallucination grading (`evaluation/04_criterion4_hallucination_audit_template.csv`) are currently in progress; all scripts are pre-configured to incorporate them automatically once completed.
+### Known Limitations
 - **Dataset Size & Class Balance:** Across the 69 valid unscripted clips, 11 of the 32 Plutchik labels (including intense states like *rage*, *terror*, and *ecstasy*) did not occur.
 - **Execution Differences:** `Qwen2.5-Omni-7B` ran clip-by-clip under 4-bit quantization on Kaggle GPUs, whereas Gemini ran manually in batches of up to 10 clips per chat (yielding batch-averaged per-clip latency and possible minor within-batch carry-over).
 - **Observer Ground Truth:** Because archival street interviews preclude self-reports, ground truth relies on 5-rater consensus (pre-consensus Fleiss' kappa = `0.078`).

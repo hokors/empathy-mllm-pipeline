@@ -50,7 +50,14 @@ def normalize(text):
     # the prompt lists labels as "interest (mild)" / "love (joy + trust)"; models sometimes copy the tag
     t = re.sub(r"\([^)]*\)", "", text.lower())
     t = re.sub(r"[^a-z]", "", t)
+    t = SYNONYMS.get(t, t)
     return t if t in LABEL_INFO or t in DYADS else None
+
+
+# Group decision (Dec 2026), applied to every model: other names for one of the 32 labels.
+# "sad" / "anticipating" are word forms of sadness / anticipation.
+# "disappointment" is a common name for Plutchik's surprise + sadness dyad, which our list calls "disapproval".
+SYNONYMS = {"disappointment": "disapproval", "sad": "sadness", "anticipating": "anticipation"}
 
 
 def normalize_modality(text):

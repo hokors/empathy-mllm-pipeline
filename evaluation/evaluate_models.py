@@ -398,6 +398,38 @@ def main():
         iaa_rows.append({"metric": f"{k}_vs_consensus_exact_pct", "value": round(rater_exact[k] / n_gt * 100, 2)})
         iaa_rows.append({"metric": f"{k}_vs_consensus_petal_pct", "value": round(rater_petal[k] / n_gt * 100, 2)})
 
+    # Per-emotion label distribution (GT vs models on TAV + ALL modes)
+    all_plutchik = list(VALID_PETALS.keys()) + list(VALID_DYADS.keys())
+    gt_counts = collections.Counter(v["label"] for v in gt.values())
+    tav_counts = {}
+    all_counts = {}
+    for model_name, rows in loaded_models:
+        valid_rows = [r for r in rows if r["clip_id"] in gt]
+        tav_counts[model_name] = collections.Counter(label_info(r["label"])["label"] for r in valid_rows if r["mode"] == "TAV")
+        all_counts[model_name] = collections.Counter(label_info(r["label"])["label"] for r in valid_rows)
+
+    extra_labels = sorted(
+        (set().union(*(c.keys() for c in tav_counts.values())) | set().union(*(c.keys() for c in all_counts.values())))
+        - set(all_plutchik)
+    )
+    ordered_labels = sorted(all_plutchik, key=lambda l: (-gt_counts[l], l)) + extra_labels
+    dist_rows = []
+    for lbl in ordered_labels:
+        info = label_info(lbl)
+        row = {
+            "label": lbl,
+            "type": "dyad" if info["is_dyad"] else ("petal" if info["valid"] else "invalid"),
+            "petal": info["petal_str"],
+            "level": info["level"] if info["level"] is not None else "N/A",
+            "gt_count": gt_counts[lbl],
+            "gt_pct": round(gt_counts[lbl] / n_gt * 100, 2),
+        }
+        for model_name, _ in loaded_models:
+            key = model_name.split(" (")[0].lower()
+            row[f"{key}_TAV_count"] = tav_counts[model_name][lbl]
+            row[f"{key}_ALL_count"] = all_counts[model_name][lbl]
+        dist_rows.append(row)
+
     # Write all CSVs
     outputs = [
         write_csv("01_criterion1_discrete_classification.csv", list(c1_rows[0].keys()), c1_rows),
@@ -408,6 +440,7 @@ def main():
         write_csv("07_supporting_modality_reliance_and_flips.csv", list(support_rows[0].keys()), support_rows),
         write_csv("08_ground_truth_and_iaa.csv", ["metric", "value"], iaa_rows),
         write_csv("09_per_clip_scored_all_models.csv", list(per_clip_rows[0].keys()), per_clip_rows),
+        write_csv("10_emotion_label_distribution.csv", list(dist_rows[0].keys()), dist_rows),
     ]
 
     print(f"Evaluated {len(loaded_models)} models on n={n_gt} valid GT clips.")

@@ -75,6 +75,7 @@ To avoid committing large media files to GitHub, the curated raw video segments,
 | `evaluation/07_supporting_modality_reliance_and_flips.csv` | Primary modality reliance (`text`/`audio`/`video` %) and cross-modal flip rates from `T`. |
 | `evaluation/08_ground_truth_and_iaa.csv` | Ground Truth distribution and 5-rater inter-annotator agreement (Fleiss' kappa, pairwise agreement). |
 | `evaluation/09_per_clip_scored_all_models.csv` | Full clip-by-clip scored predictions across all models and modes. |
+| `evaluation/10_emotion_label_distribution.csv` | Per-emotion clip counts across all 32 Plutchik labels for Ground Truth, Gemini, and Qwen (`TAV` and all modes). |
 | `evaluation/generate_figures.py` | Zero-dependency Python script generating publication-ready SVG/PNG charts directly from `evaluation/*.csv`. |
 | `evaluation/figures/` | Generated charts (`fig1_modality_ablation`, `fig2_intensity_distribution`, `fig3_modality_reliance_and_latency` in `.png` and `.svg`). |
 | `notebooks/qwen_manual_runs_kaggle.ipynb` | Kaggle 2× T4 notebook used to run `Qwen2.5-Omni-7B` (4-bit NF4) across all 365 clip-mode runs. |
